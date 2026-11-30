@@ -2014,7 +2014,7 @@
           "sent_at_ist": "2026-11-27T04:10:51+05:30"
         }
       ],
-      "status": "active",
+      "status": "replied",
       "interval_days": 6,
       "category": "student",
       "step_gaps": {
@@ -2098,18 +2098,24 @@
       "first_name": "Afsaneh",
       "to": "afsanebabak@gmail.com",
       "subject": "A student from Mumbai interested in ETH Zurich",
-      "first_sent": null,
+      "first_sent": "2026-11-30",
       "tz": "Europe/Zurich",
       "generic_inbox": false,
       "suggested_person": "",
       "person_email": "",
-      "message_id": null,
+      "message_id": "<179603809458.2398.10620229803745992673@gmail.com>",
       "steps": [
         "Hi Afsaneh,\n\nI found your name on LinkedIn while looking into ETH Zurich, which I'm thinking about for my master's.\n\nI'm a final-year Computer Engineering student in Mumbai (Honours in Data Science & AI). If you don't mind, I'd love to have a short chat to learn from your experience.\n\nWould you have 15 minutes sometime in the next few weeks? I'm happy to work around your schedule.\n\nThank you!\n\nBest regards,\nAnushree Revankar",
         "Hi Afsaneh,\n\nJust bringing this back up in case it got buried. Even a short reply would mean a lot. Thanks!\n\nAnushree",
         "Hi Afsaneh,\n\nI know you're busy, so this is my last note. If you ever have 15 minutes for a quick chat, I'd be really grateful. Thanks again!\n\nAnushree"
       ],
-      "sent_steps": [],
+      "sent_steps": [
+        {
+          "date": "2026-11-30",
+          "to": "afsanebabak@gmail.com",
+          "sent_at_ist": "2026-11-30T16:58:15+05:30"
+        }
+      ],
       "status": "active",
       "interval_days": 2,
       "step_gaps": {
@@ -2217,7 +2223,7 @@
           "sent_at_ist": "2026-11-28T02:41:08+05:30"
         }
       ],
-      "status": "active",
+      "status": "replied",
       "interval_days": 2,
       "step_gaps": {
         "1": 2,
@@ -2326,19 +2332,25 @@
       "first_name": "Changling",
       "to": "changlingli.mpi@gmail.com",
       "subject": "A student from Mumbai interested in the Jinesis AI Lab",
-      "first_sent": null,
+      "first_sent": "2026-11-30",
       "tz": "Europe/Zurich",
       "generic_inbox": false,
       "suggested_person": "",
       "person_email": "",
-      "message_id": null,
+      "message_id": "<179603810424.2398.8046135916485974631@gmail.com>",
       "step_attach": {},
       "steps": [
         "Hi Changling,\n\nI came across your work while reading about Prof. Zhijing Jin's Jinesis AI Lab. I'm a final-year Computer Engineering student in Mumbai (Honours in Data Science & AI), and I'm hoping to join the lab as a remote student researcher.\n\nI saw you did your master's at ETH while working on AI safety with the lab, and are now starting a PhD at MPI-IS. I'd love to hear how that path worked out.\n\nIf you don't mind, I'd love to have a short chat to learn from your experience, like how you started working with Prof. Jin and what the work is like day to day. Would you have 15 minutes sometime in the next few weeks? I'm happy to work around your schedule.\n\nThank you!\n\nBest regards,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar",
         "Hi Changling,\n\nJust bringing this back up in case it got buried. Even a short reply would mean a lot. Thanks!\n\nAnushree",
         "Hi Changling,\n\nI know you're busy, so this is my last note. If you ever have time for a quick chat, I'd be really grateful. Thanks again!\n\nAnushree"
       ],
-      "sent_steps": [],
+      "sent_steps": [
+        {
+          "date": "2026-11-30",
+          "to": "changlingli.mpi@gmail.com",
+          "sent_at_ist": "2026-11-30T16:59:51+05:30"
+        }
+      ],
       "status": "active",
       "interval_days": 2,
       "step_gaps": {

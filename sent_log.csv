@@ -227,3 +227,5 @@ timestamp,source,id,company,to,subject,status,error
 2026-11-28T02:38:27,auto first email,scheduled#jinlab#zjin.admin@cs.toronto.edu,Prof. Zhijing Jin (Jinesis AI Lab),zjin.admin@cs.toronto.edu,Remote student researcher: LLM evaluation and multi-agent work (student from Mumbai),sent,
 2026-11-28T02:39:42,auto first email,scheduled#jinlab#yjyang@cs.toronto.edu,Yongjin Yang (Jinesis AI Lab),yjyang@cs.toronto.edu,A student from Mumbai interested in the Jinesis AI Lab,sent,
 2026-11-28T02:41:08,auto first email,scheduled#jinlab#furkandanisman@gmail.com,Furkan Danisman (Jinesis AI Lab),furkandanisman@gmail.com,A student from Mumbai interested in the Jinesis AI Lab,sent,
+2026-11-30T16:58:15,auto first email,scheduled#students#afsanebabak@gmail.com,Afsaneh Bababak (student),afsanebabak@gmail.com,A student from Mumbai interested in ETH Zurich,sent,
+2026-11-30T16:59:51,auto first email,scheduled#jinlab#changlingli.mpi@gmail.com,Changling Li (Jinesis AI Lab),changlingli.mpi@gmail.com,A student from Mumbai interested in the Jinesis AI Lab,sent,
