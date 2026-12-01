@@ -2326,6 +2326,11 @@
           "date": "2026-11-27",
           "to": "aharrasse@ethz.ch",
           "sent_at_ist": "2026-11-27T16:17:57+05:30"
+        },
+        {
+          "date": "2026-12-01",
+          "to": "aharrasse@ethz.ch",
+          "sent_at_ist": "2026-12-01T19:59:00+05:30"
         }
       ],
       "status": "active",
