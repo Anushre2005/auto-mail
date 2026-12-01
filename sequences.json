@@ -1756,7 +1756,7 @@
           "sent_at_ist": "2026-11-27T04:08:14+05:30"
         }
       ],
-      "status": "active",
+      "status": "replied",
       "interval_days": 6,
       "category": "student",
       "step_gaps": {
