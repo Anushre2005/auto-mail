@@ -243,3 +243,4 @@ timestamp,source,id,company,to,subject,status,error
 2026-12-01T20:10:35,manual first email,scheduled#students7u#vinitachimalgi@gmail.com,Vinita Chimalgi (student),vinitachimalgi@gmail.com,A student from Mumbai interested in MS&E at Stanford,sent,
 2026-12-01T20:11:27,manual first email,scheduled#students7u#mehta.ashan@northeastern.edu,Ashana Mehta (student),mehta.ashan@northeastern.edu,A student from Mumbai interested in the MS in Business Analytics at Northeastern,sent,
 2026-12-01T20:12:20,manual first email,scheduled#students7u#vs3273@nyu.edu,Varad Suryavanshi (student),vs3273@nyu.edu,A student from Mumbai interested in the MS in Computer Science at NYU,sent,
+2026-12-01T20:13:12,manual first email,scheduled#students7u#singhadit.505@gmail.com,Aditya Singh (student),singhadit.505@gmail.com,A student from Mumbai interested in the MS in IT Project Management at NYU,sent,
