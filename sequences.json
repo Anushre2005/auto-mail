@@ -2117,7 +2117,7 @@
           "sent_at_ist": "2026-12-01T20:08:51+05:30"
         }
       ],
-      "status": "active",
+      "status": "replied",
       "interval_days": 2,
       "step_gaps": {
         "1": 2,
@@ -2603,7 +2603,7 @@
           "sent_at_ist": "2026-12-01T20:13:12+05:30"
         }
       ],
-      "status": "active",
+      "status": "replied",
       "interval_days": 2,
       "step_gaps": {
         "1": 2,
