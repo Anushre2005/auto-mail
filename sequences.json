@@ -2252,13 +2252,14 @@
         "Hi Andrei,\n\nI know you're busy, so this is my last note. If you ever have time for a quick chat, I'd be really grateful. Thanks again!\n\nAnushree"
       ],
       "sent_steps": [],
-      "status": "active",
+      "status": "paused",
       "interval_days": 2,
       "step_gaps": {
         "1": 2,
         "2": 1
       },
-      "category": "student"
+      "category": "student",
+      "paused_from": "active"
     },
     {
       "id": "scheduled#jinlab#jiaruil5@andrew.cmu.edu",
@@ -2281,13 +2282,14 @@
         "Hi Jiarui,\n\nI know you're busy, so this is my last note. If you ever have time for a quick chat, I'd be really grateful. Thanks again!\n\nAnushree"
       ],
       "sent_steps": [],
-      "status": "active",
+      "status": "paused",
       "interval_days": 2,
       "step_gaps": {
         "1": 2,
         "2": 1
       },
-      "category": "student"
+      "category": "student",
+      "paused_from": "active"
     },
     {
       "id": "scheduled#jinlab#aharrasse@ethz.ch",
@@ -2380,13 +2382,14 @@
         "Hi Sawal,\n\nI know you're busy, so this is my last note. If you ever have time for a quick chat, I'd be really grateful. Thanks again!\n\nAnushree"
       ],
       "sent_steps": [],
-      "status": "active",
+      "status": "paused",
       "interval_days": 2,
       "step_gaps": {
         "1": 2,
         "2": 1
       },
-      "category": "student"
+      "category": "student",
+      "paused_from": "active"
     },
     {
       "id": "scheduled#students7u#shubham9@stanford.edu",
