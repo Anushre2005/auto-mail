@@ -2483,18 +2483,24 @@
       "first_name": "Vinita",
       "to": "vinitachimalgi@gmail.com",
       "subject": "A student from Mumbai interested in MS&E at Stanford",
-      "first_sent": null,
+      "first_sent": "2026-12-01",
       "tz": "America/Los_Angeles",
       "generic_inbox": false,
       "suggested_person": "",
       "person_email": "",
-      "message_id": null,
+      "message_id": "<179613603171.44252.9693269425748710926@gmail.com>",
       "steps": [
         "Hi Vinita,\n\nI saw on LinkedIn that you went from Pune University to MS&E at Stanford, which I'm thinking about for my master's. I'm a final-year Computer Engineering student in Mumbai (Honours in Data Science & AI), so your path is really close to mine.\n\nIf you don't mind, I'd love to have a short chat to learn from your experience. Would you have 15 minutes sometime in the next few weeks? I'm happy to work around your schedule.\n\nThank you!\n\nBest regards,\nAnushree Revankar",
         "Hi Vinita,\n\nJust bringing this back up in case it got buried. Even a short reply would mean a lot. Thanks!\n\nAnushree",
         "Hi Vinita,\n\nI know you're busy, so this is my last note. If you ever have 15 minutes for a quick chat, I'd be really grateful. Thanks again!\n\nAnushree"
       ],
-      "sent_steps": [],
+      "sent_steps": [
+        {
+          "date": "2026-12-01",
+          "to": "vinitachimalgi@gmail.com",
+          "sent_at_ist": "2026-12-01T20:10:35+05:30"
+        }
+      ],
       "status": "active",
       "interval_days": 2,
       "step_gaps": {
