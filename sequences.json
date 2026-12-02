@@ -1922,7 +1922,7 @@
           "sent_at_ist": "2026-12-01T20:05:03+05:30"
         }
       ],
-      "status": "active",
+      "status": "replied",
       "interval_days": 6,
       "category": "student",
       "step_gaps": {
@@ -2366,9 +2366,14 @@
           "date": "2026-12-01",
           "to": "aharrasse@ethz.ch",
           "sent_at_ist": "2026-12-01T19:59:00+05:30"
+        },
+        {
+          "date": "2026-12-02",
+          "to": "aharrasse@ethz.ch",
+          "sent_at_ist": "2026-12-02T16:14:55+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 2,
       "step_gaps": {
         "1": 2,

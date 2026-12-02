@@ -245,3 +245,4 @@ timestamp,source,id,company,to,subject,status,error
 2026-12-01T20:12:20,manual first email,scheduled#students7u#vs3273@nyu.edu,Varad Suryavanshi (student),vs3273@nyu.edu,A student from Mumbai interested in the MS in Computer Science at NYU,sent,
 2026-12-01T20:13:12,manual first email,scheduled#students7u#singhadit.505@gmail.com,Aditya Singh (student),singhadit.505@gmail.com,A student from Mumbai interested in the MS in IT Project Management at NYU,sent,
 2026-12-01T20:14:07,manual first email,scheduled#students7u#vikraantsharma123@gmail.com,Vikraant Gopal Sharma (student),vikraantsharma123@gmail.com,A student from Mumbai interested in the MS in Management of Technology at NYU,sent,
+2026-12-02T16:14:55,auto follow-up 2,scheduled#jinlab#aharrasse@ethz.ch,Abir Harrasse (Jinesis AI Lab),aharrasse@ethz.ch,Re: A student from Mumbai interested in the Jinesis AI Lab,sent,
