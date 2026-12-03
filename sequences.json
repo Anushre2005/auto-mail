@@ -2684,6 +2684,161 @@
         "2": 1
       },
       "category": "student"
+    },
+    {
+      "id": "scheduled#nusprofs#knmnyn@nus.edu.sg",
+      "kind": "scheduled",
+      "first_email": true,
+      "company": "Assoc. Prof. Min-Yen Kan (NUS SoC)",
+      "first_name": "Prof. Kan",
+      "to": "knmnyn@nus.edu.sg",
+      "subject": "Student from Mumbai: NUS Summer Research Internship 2027 (NLP, RAG)",
+      "first_sent": null,
+      "tz": "Asia/Singapore",
+      "generic_inbox": false,
+      "suggested_person": "",
+      "person_email": "",
+      "message_id": null,
+      "step_attach": {
+        "0": "Anushree_Revankar_Resume.pdf"
+      },
+      "steps": [
+        "Dear Prof. Kan,\n\nI'm a final-year Computer Engineering student at DJ Sanghvi College of Engineering in Mumbai (Honours in Data Science & AI), graduating in June 2027.\n\nI read about your work on large language models, retrieval augmented generation and access to scientific literature. It is close to what I have been doing:\n\n- With a teammate, I'm writing a research paper on question-answering embeddings, testing them for finding clauses in legal contracts (the CUAD dataset).\n- I found that a popular clinical-trial benchmark (TrialBench) had scrambled labels and wrote a paper auditing it.\n- At my internship at HTL I built PreQue AI, an LLM app that fills in pre-qualification forms using search over a vector store, with a feedback loop that learns from corrections.\n\nI'm applying to the NUS SoC Summer Research Internship 2027, and I would really like to work with you. Would you be open to me listing you as a preferred advisor?\n\nMy resume is attached. Thank you for your time.\n\nBest regards,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar",
+        "Dear Prof. Kan,\n\nI'm following up on my note below in case it got buried. The internship deadline is 15 January, so even a short reply would help me a lot. Thank you!\n\nAnushree",
+        "Dear Prof. Kan,\n\nI know you're very busy, so this is my last note. If you are open to me listing you as an advisor, or have any advice, I would be really grateful. Thank you again!\n\nAnushree"
+      ],
+      "sent_steps": [],
+      "status": "active",
+      "interval_days": 2,
+      "step_gaps": {
+        "1": 2,
+        "2": 1
+      },
+      "category": "professor"
+    },
+    {
+      "id": "scheduled#nusprofs#nght@comp.nus.edu.sg",
+      "kind": "scheduled",
+      "first_email": true,
+      "company": "Prof. Hwee Tou Ng (NUS SoC)",
+      "first_name": "Prof. Ng",
+      "to": "nght@comp.nus.edu.sg",
+      "subject": "Student from Mumbai: NUS Summer Research Internship 2027 / research assistant (NLP)",
+      "first_sent": null,
+      "tz": "Asia/Singapore",
+      "generic_inbox": false,
+      "suggested_person": "",
+      "person_email": "",
+      "message_id": null,
+      "step_attach": {
+        "0": "Anushree_Revankar_Resume.pdf"
+      },
+      "steps": [
+        "Dear Prof. Ng,\n\nI'm a final-year Computer Engineering student at DJ Sanghvi College of Engineering in Mumbai (Honours in Data Science & AI), graduating in June 2027.\n\nI'm very interested in natural language processing research, and your group is one of the main reasons I'm applying to NUS. A few things I have worked on:\n\n- With a teammate, I'm writing a research paper on question-answering embeddings for legal contracts (CUAD).\n- I found that a popular clinical-trial benchmark (TrialBench) had scrambled labels and wrote a paper auditing it.\n- I co-wrote a paper evaluating how well LLMs make ride-hailing dispatch decisions during monsoon rain in India.\n\nI'm applying to the NUS SoC Summer Research Internship 2027, and I would really like to work with you. Would you be open to me listing you as a preferred advisor?\n\nI also saw on your page that you have openings for research assistants. After I graduate in June 2027, I would be glad to be considered for one of these roles.\n\nMy resume is attached. Thank you for your time.\n\nBest regards,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar",
+        "Dear Prof. Ng,\n\nI'm following up on my note below in case it got buried. The internship deadline is 15 January, so even a short reply would help me a lot. Thank you!\n\nAnushree",
+        "Dear Prof. Ng,\n\nI know you're very busy, so this is my last note. If you are open to me listing you as an advisor, or have any advice, I would be really grateful. Thank you again!\n\nAnushree"
+      ],
+      "sent_steps": [],
+      "status": "active",
+      "interval_days": 2,
+      "step_gaps": {
+        "1": 2,
+        "2": 1
+      },
+      "category": "professor"
+    },
+    {
+      "id": "scheduled#nusprofs#bhooi@comp.nus.edu.sg",
+      "kind": "scheduled",
+      "first_email": true,
+      "company": "Asst. Prof. Bryan Hooi (NUS SoC)",
+      "first_name": "Prof. Hooi",
+      "to": "bhooi@comp.nus.edu.sg",
+      "subject": "Student from Mumbai: NUS Summer Research Internship 2027 (trustworthy LLMs)",
+      "first_sent": null,
+      "tz": "Asia/Singapore",
+      "generic_inbox": false,
+      "suggested_person": "",
+      "person_email": "",
+      "message_id": null,
+      "step_attach": {
+        "0": "Anushree_Revankar_Resume.pdf"
+      },
+      "steps": [
+        "Dear Prof. Hooi,\n\nI'm a final-year Computer Engineering student at DJ Sanghvi College of Engineering in Mumbai (Honours in Data Science & AI), graduating in June 2027.\n\nYour research on making models more reliable and aware of what they don't know is very close to what I care about:\n\n- I found that a popular clinical-trial benchmark (TrialBench) had scrambled labels and wrote a paper auditing it, so I care a lot about whether results can be trusted.\n- I co-wrote a paper evaluating open LLMs (Llama and Qwen) as decision makers for ride-hailing dispatch during monsoon rain, comparing their choices under different prompt setups.\n- At my internship at HTL I built PreQue AI, an LLM app with search over a vector store and a feedback loop.\n\nI'm applying to the NUS SoC Summer Research Internship 2027, and I would really like to work with you. Would you be open to me listing you as a preferred advisor?\n\nMy resume is attached. Thank you for your time.\n\nBest regards,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar",
+        "Dear Prof. Hooi,\n\nI'm following up on my note below in case it got buried. The internship deadline is 15 January, so even a short reply would help me a lot. Thank you!\n\nAnushree",
+        "Dear Prof. Hooi,\n\nI know you're very busy, so this is my last note. If you are open to me listing you as an advisor, or have any advice, I would be really grateful. Thank you again!\n\nAnushree"
+      ],
+      "sent_steps": [],
+      "status": "active",
+      "interval_days": 2,
+      "step_gaps": {
+        "1": 2,
+        "2": 1
+      },
+      "category": "professor"
+    },
+    {
+      "id": "scheduled#nusprofs#whsu@comp.nus.edu.sg",
+      "kind": "scheduled",
+      "first_email": true,
+      "company": "Prof. Wynne Hsu (NUS SoC)",
+      "first_name": "Prof. Hsu",
+      "to": "whsu@comp.nus.edu.sg",
+      "subject": "Student from Mumbai: NUS Summer Research Internship 2027 / research assistant (AI in health)",
+      "first_sent": null,
+      "tz": "Asia/Singapore",
+      "generic_inbox": false,
+      "suggested_person": "",
+      "person_email": "",
+      "message_id": null,
+      "step_attach": {
+        "0": "Anushree_Revankar_Resume.pdf"
+      },
+      "steps": [
+        "Dear Prof. Hsu,\n\nI'm a final-year Computer Engineering student at DJ Sanghvi College of Engineering in Mumbai (Honours in Data Science & AI), graduating in June 2027.\n\nI read about the AI in Health Grand Challenge and your work on predictive, personalised care for diabetes, hypertension and high cholesterol. Healthcare AI is where I would most like to work:\n\n- I found that a popular clinical-trial benchmark (TrialBench) had scrambled labels and wrote a paper auditing it.\n- With a teammate, I'm writing a research paper on question-answering embeddings, which give readable features for text.\n- At my internship at HTL I built PreQue AI, an LLM app with search over a vector store.\n\nI'm applying to the NUS SoC Summer Research Internship 2027, and I would really like to work with you. Would you be open to me listing you as a preferred advisor?\n\nI also saw on your page that you have openings for research assistants. After I graduate in June 2027, I would be glad to be considered for one of these roles.\n\nMy resume is attached. Thank you for your time.\n\nBest regards,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar",
+        "Dear Prof. Hsu,\n\nI'm following up on my note below in case it got buried. The internship deadline is 15 January, so even a short reply would help me a lot. Thank you!\n\nAnushree",
+        "Dear Prof. Hsu,\n\nI know you're very busy, so this is my last note. If you are open to me listing you as an advisor, or have any advice, I would be really grateful. Thank you again!\n\nAnushree"
+      ],
+      "sent_steps": [],
+      "status": "active",
+      "interval_days": 2,
+      "step_gaps": {
+        "1": 2,
+        "2": 1
+      },
+      "category": "professor"
+    },
+    {
+      "id": "scheduled#nusprofs#leeml@comp.nus.edu.sg",
+      "kind": "scheduled",
+      "first_email": true,
+      "company": "Prof. Mong Li Lee (NUS SoC)",
+      "first_name": "Prof. Lee",
+      "to": "leeml@comp.nus.edu.sg",
+      "subject": "Student from Mumbai: NUS Summer Research Internship 2027 / research assistant (health data)",
+      "first_sent": null,
+      "tz": "Asia/Singapore",
+      "generic_inbox": false,
+      "suggested_person": "",
+      "person_email": "",
+      "message_id": null,
+      "step_attach": {
+        "0": "Anushree_Revankar_Resume.pdf"
+      },
+      "steps": [
+        "Dear Prof. Lee,\n\nI'm a final-year Computer Engineering student at DJ Sanghvi College of Engineering in Mumbai (Honours in Data Science & AI), graduating in June 2027.\n\nI read about the JARVIS-DHL project on chronic care with AI, and your work on data cleaning and combining data from different sources. That is the part of data work I enjoy most:\n\n- I found that a popular clinical-trial benchmark (TrialBench) had scrambled labels and wrote a paper auditing it. Most of that work was checking and cleaning data.\n- I co-wrote a paper that scores ride-hailing risk from rainfall data during the monsoon in Indian cities, and checked those scores against reported flooding incidents.\n- At my internship at HTL I built PreQue AI, an LLM app with search over a vector store.\n\nI'm applying to the NUS SoC Summer Research Internship 2027, and I would really like to work with you. Would you be open to me listing you as a preferred advisor?\n\nI also saw on your page that you have openings for research assistants. After I graduate in June 2027, I would be glad to be considered for one of these roles.\n\nMy resume is attached. Thank you for your time.\n\nBest regards,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar",
+        "Dear Prof. Lee,\n\nI'm following up on my note below in case it got buried. The internship deadline is 15 January, so even a short reply would help me a lot. Thank you!\n\nAnushree",
+        "Dear Prof. Lee,\n\nI know you're very busy, so this is my last note. If you are open to me listing you as an advisor, or have any advice, I would be really grateful. Thank you again!\n\nAnushree"
+      ],
+      "sent_steps": [],
+      "status": "active",
+      "interval_days": 2,
+      "step_gaps": {
+        "1": 2,
+        "2": 1
+      },
+      "category": "professor"
     }
   ]
 }
