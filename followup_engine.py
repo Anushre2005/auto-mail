@@ -483,9 +483,15 @@ def send_now(data: dict, seq: dict, text: str | None = None) -> str:
 def run(dry_run: bool = False, force_window: bool = False, manual: bool = False) -> None:
     """manual=True is the app's "Send all due emails now" button: it ignores the morning time slots,
     the weekend rule, the per-run limit and the pause switch (daily limits still apply)."""
-    force_window = force_window or manual
     data = load()
     st = data["settings"]
+    # settings.send_all_once = True: the next real run (e.g. the cloud one) acts like the app's
+    # "Send all due emails now" button once, then switches the flag off again
+    if st.get("send_all_once") and not dry_run:
+        manual = True
+        st["send_all_once"] = False
+        save(data)
+    force_window = force_window or manual
     if st.get("paused") and not (dry_run or manual):  # a check-only run still reads replies while paused
         log("Paused: nothing sent. Unpause in the app's Auto follow-ups tab.")
         return
