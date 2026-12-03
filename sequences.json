@@ -1686,9 +1686,14 @@
           "date": "2026-12-01",
           "to": "anara@ischool.berkeley.edu",
           "sent_at_ist": "2026-12-01T20:01:53+05:30"
+        },
+        {
+          "date": "2026-12-02",
+          "to": "anara@ischool.berkeley.edu",
+          "sent_at_ist": "2026-12-03T05:49:18+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 6,
       "category": "student",
       "step_gaps": {
@@ -1837,9 +1842,14 @@
           "date": "2026-12-01",
           "to": "dmeghana@ischool.berkeley.edu",
           "sent_at_ist": "2026-12-01T20:02:58+05:30"
+        },
+        {
+          "date": "2026-12-02",
+          "to": "dmeghana@ischool.berkeley.edu",
+          "sent_at_ist": "2026-12-03T05:50:40+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 6,
       "category": "student",
       "step_gaps": {
@@ -2003,9 +2013,14 @@
           "date": "2026-12-01",
           "to": "sanjaliroy@ischool.berkeley.edu",
           "sent_at_ist": "2026-12-01T20:06:12+05:30"
+        },
+        {
+          "date": "2026-12-02",
+          "to": "sanjaliroy@ischool.berkeley.edu",
+          "sent_at_ist": "2026-12-03T05:51:58+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 6,
       "category": "student",
       "step_gaps": {
@@ -2076,9 +2091,14 @@
           "date": "2026-12-01",
           "to": "iuliiak@uci.edu",
           "sent_at_ist": "2026-12-01T20:07:47+05:30"
+        },
+        {
+          "date": "2026-12-02",
+          "to": "iuliiak@uci.edu",
+          "sent_at_ist": "2026-12-03T05:53:05+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 6,
       "category": "student",
       "step_gaps": {

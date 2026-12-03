@@ -246,3 +246,7 @@ timestamp,source,id,company,to,subject,status,error
 2026-12-01T20:13:12,manual first email,scheduled#students7u#singhadit.505@gmail.com,Aditya Singh (student),singhadit.505@gmail.com,A student from Mumbai interested in the MS in IT Project Management at NYU,sent,
 2026-12-01T20:14:07,manual first email,scheduled#students7u#vikraantsharma123@gmail.com,Vikraant Gopal Sharma (student),vikraantsharma123@gmail.com,A student from Mumbai interested in the MS in Management of Technology at NYU,sent,
 2026-12-02T16:14:55,auto follow-up 2,scheduled#jinlab#aharrasse@ethz.ch,Abir Harrasse (Jinesis AI Lab),aharrasse@ethz.ch,Re: A student from Mumbai interested in the Jinesis AI Lab,sent,
+2026-12-03T05:49:18,auto follow-up 2,scheduled#students#anara@ischool.berkeley.edu,Anara Askhatsson (student),anara@ischool.berkeley.edu,Re: A student from Mumbai interested in MIMS,sent,
+2026-12-03T05:50:40,auto follow-up 2,scheduled#students#dmeghana@ischool.berkeley.edu,Meghana Denduluri (student),dmeghana@ischool.berkeley.edu,Re: A student from Mumbai interested in MIMS,sent,
+2026-12-03T05:51:58,auto follow-up 2,scheduled#students#sanjaliroy@ischool.berkeley.edu,Sanjali Roy (student),sanjaliroy@ischool.berkeley.edu,Re: A student from Mumbai interested in MIMS,sent,
+2026-12-03T05:53:05,auto follow-up 2,scheduled#students#iuliiak@uci.edu,Julia Kim (student),iuliiak@uci.edu,Re: A student from Mumbai interested in the MS in Biotech Management,sent,
