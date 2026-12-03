@@ -10,7 +10,7 @@
     "max_per_run": 4,
     "max_per_day": 40,
     "max_new_per_day": 30,
-    "paused": false,
+    "paused": true,
     "allow_shared_inboxes": [
       "hiring@opsfleet.com",
       "careers@proofline.sh",
@@ -22,7 +22,7 @@
       "jobs@biobase.ai",
       "jobs@thisdot.co"
     ],
-    "send_all_once": true
+    "send_all_once": false
   },
   "sequences": [
     {
