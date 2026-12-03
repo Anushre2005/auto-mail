@@ -2839,6 +2839,68 @@
         "2": 1
       },
       "category": "professor"
+    },
+    {
+      "id": "scheduled#nusra#ephdbsl@nus.edu.sg",
+      "kind": "scheduled",
+      "first_email": true,
+      "company": "Asst. Prof. Borame Dickens (NUS SSHSPH)",
+      "first_name": "Prof. Dickens",
+      "to": "ephdbsl@nus.edu.sg",
+      "subject": "Research Assistant (Quantitative) posting: student from Mumbai, data science",
+      "first_sent": null,
+      "tz": "Asia/Singapore",
+      "generic_inbox": false,
+      "suggested_person": "",
+      "person_email": "",
+      "message_id": null,
+      "step_attach": {
+        "0": "Anushree_Revankar_Resume.pdf"
+      },
+      "steps": [
+        "Dear Prof. Dickens,\n\nI'm a final-year Computer Engineering student at DJ Sanghvi College of Engineering in Mumbai (Honours in Data Science & AI), graduating in June 2027.\n\nI saw your Research Assistant (Quantitative) posting, and your work on how the environment affects disease really interests me. I'd love to know if I could work on a project with your team.\n\nA few things that may be relevant:\n\n- I co-wrote a paper that scores ride-hailing risk from rainfall data during the monsoon in Indian cities, and checked those scores against reported flooding incidents.\n- I found that a popular clinical-trial benchmark (TrialBench) had scrambled labels and wrote a paper auditing it, so I'm used to checking health data carefully.\n- I work mostly in Python (pandas, scikit-learn) and I'm happy to pick up R.\n\nI graduate in June 2027 and would be glad to be considered for the Research Assistant role after that. Before then, I could also help remotely and part-time on a small piece of an ongoing project, like data cleaning or running an analysis.\n\nWould you be open to a short chat about this?\n\nMy resume is attached. Thank you for your time.\n\nBest regards,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar",
+        "Dear Prof. Dickens,\n\nI'm following up on my note below in case it got buried. Even a short reply would mean a lot. Thank you!\n\nAnushree",
+        "Dear Prof. Dickens,\n\nI know you're very busy, so this is my last note. If there is ever a project I could help with, I'd be really grateful to hear about it. Thank you again!\n\nAnushree"
+      ],
+      "sent_steps": [],
+      "status": "active",
+      "interval_days": 3,
+      "step_gaps": {
+        "1": 3,
+        "2": 3
+      },
+      "category": "professor"
+    },
+    {
+      "id": "scheduled#nusra#sgfin@nus.edu.sg",
+      "kind": "scheduled",
+      "first_email": true,
+      "company": "NUS Sustainable and Green Finance Institute (SGFIN)",
+      "first_name": "SGFIN team",
+      "to": "sgfin@nus.edu.sg",
+      "subject": "Research Analyst (ML/AI) role and research projects: student from Mumbai",
+      "first_sent": null,
+      "tz": "Asia/Singapore",
+      "generic_inbox": true,
+      "suggested_person": "",
+      "person_email": "",
+      "message_id": null,
+      "step_attach": {
+        "0": "Anushree_Revankar_Resume.pdf"
+      },
+      "steps": [
+        "Dear SGFIN team,\n\nI'm a final-year Computer Engineering student at DJ Sanghvi College of Engineering in Mumbai (Honours in Data Science & AI), graduating in June 2027.\n\nI came across SGFIN's Research Analyst position in machine learning and AI, and your work on measuring companies' environmental and social performance from their data. I'm writing to ask whether I could work on a research project with the institute.\n\nA few things that may be relevant:\n\n- With a teammate, I'm writing a research paper on question-answering embeddings, testing them for finding clauses in legal contracts. It is a way of turning long documents into clear, readable features.\n- At my internship at HTL I built PreQue AI, an LLM app that reads company documents to fill in pre-qualification forms, using search over a vector store.\n- I found that a popular clinical-trial benchmark (TrialBench) had scrambled labels and wrote a paper auditing it.\n\nI graduate in June 2027 and would be glad to be considered for a Research Analyst role after that. Before then, I could also help remotely and part-time on a small project, for example pulling information out of company reports with LLMs.\n\nCould you let me know if this might be possible, or who would be the right person to speak to?\n\nMy resume is attached. Thank you for your time.\n\nBest regards,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar",
+        "Dear SGFIN team,\n\nI'm following up on my note below in case it got buried. Even a short reply would mean a lot. Thank you!\n\nAnushree",
+        "Dear SGFIN team,\n\nI know you're very busy, so this is my last note. If there is ever a project I could help with, I'd be really grateful to hear about it. Thank you again!\n\nAnushree"
+      ],
+      "sent_steps": [],
+      "status": "active",
+      "interval_days": 3,
+      "step_gaps": {
+        "1": 3,
+        "2": 3
+      },
+      "category": "professor"
     }
   ]
 }
