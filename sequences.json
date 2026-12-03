@@ -221,7 +221,7 @@
       "steps": [
         "Dear Prof. Zitnik,\n\nYour lab's work on AI scientists, especially ToolUniverse and the idea of agents that connect evidence and guide experiments, is the most exciting direction I've seen for agentic AI. Building agents that use tools reliably is exactly the kind of engineering I enjoy.\n\nI'm a final-year Computer Engineering student in Mumbai (honours in Data Science & AI, CGPA 9.1). At my HTL internship I build LLM tools end to end, including PreQue AI, a Claude-powered app with semantic search and a feedback loop that learns from corrections. I've also built multi-agent and RAG systems, and I work with Python, Hugging Face Transformers and ChromaDB.\n\nI'd love to contribute to your group remotely, for example by adding and testing tools, building evaluations, or improving agent pipelines. I'm happy to start with a small, well-defined task.\n\nWould you or a member of your lab be open to a short conversation at a time that suits you?\n\nWarm regards,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar",
         "Dear {first},\n\nI'm following up on my email about a remote research internship in your lab. I'm happy to start with any small task, like cleaning a dataset or reproducing a result from one of your papers.\n\nThank you for your time,\nAnushree Revankar",
-        "Dear {first},\n\nA short update since my last email. I've finished a paper on predicting clinical-trial approval with the TrialBench benchmark. Every model I built, from random forests to a multimodal network with ClinicalBERT and ChemBERTa, got stuck at about 0.57 AUROC. When I checked the data, I found that the popular Hugging Face copy of TrialBench matches labels to trials by row order, so the labels are scrambled: only 51.5% match the official ones. With the correct labels, a simple LightGBM model reaches 0.773 AUROC. I also found that almost half of the \"failed\" trials were stopped for recruitment or business reasons, not because the drug failed.\n\nI'm looking for a professor to guide me in finishing the paper and choosing where to publish, and I'd be glad to work on it with your group. A one-page summary is attached. May I send you the full draft?\n\nThank you for your time,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar | anushree.revankar102@gmail.com"
+        "Dear {first},\n\nI'm writing once more about my note on the TrialBench label error.\n\nI graduate in June 2027, and I'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nThank you for your time,\nAnushree Revankar"
       ],
       "sent_steps": [
         {
@@ -235,13 +235,12 @@
           "sent_at_ist": "2026-11-17T12:59:35+05:30"
         }
       ],
-      "status": "paused",
+      "status": "active",
       "interval_days": 4,
       "step_attach": {
         "2": "Revankar_TrialBench_summary.pdf"
       },
-      "category": "paper",
-      "paused_from": "active"
+      "category": "paper"
     },
     {
       "id": "scheduled#professor_emails.md#14",
@@ -260,7 +259,7 @@
       "steps": [
         "Dear Prof. Luo,\n\nYour lab's work on clinical natural language processing and multimodal machine learning, and your focus on evaluating AI for fairness and transparency, is exactly the kind of applied research I'd like to be part of.\n\nI'm a final-year Computer Engineering student in Mumbai (honours in Data Science & AI, CGPA 9.1). At my HTL internship I build NLP and LLM tools end to end, including PreQue AI, a Claude-powered app that extracts information from unstructured forms using semantic search and a feedback loop that learns from corrections. I work with Python, scikit-learn, XGBoost, SHAP and Hugging Face Transformers.\n\nI'd love to contribute to your lab remotely, whether on data processing, model development or evaluation. I'm happy to start with a small, well-defined task.\n\nWould you be open to a short conversation at your convenience?\n\nWarm regards,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar",
         "Dear {first},\n\nI'm following up on my email about a remote research internship in your lab. I'm happy to start with any small task, like cleaning a dataset or reproducing a result from one of your papers.\n\nThank you for your time,\nAnushree Revankar",
-        "Dear {first},\n\nA short update since my last email. I've finished a paper on predicting clinical-trial approval with the TrialBench benchmark. Every model I built, from random forests to a multimodal network with ClinicalBERT and ChemBERTa, got stuck at about 0.57 AUROC. When I checked the data, I found that the popular Hugging Face copy of TrialBench matches labels to trials by row order, so the labels are scrambled: only 51.5% match the official ones. With the correct labels, a simple LightGBM model reaches 0.773 AUROC. I also found that almost half of the \"failed\" trials were stopped for recruitment or business reasons, not because the drug failed.\n\nI'm looking for a professor to guide me in finishing the paper and choosing where to publish, and I'd be glad to work on it with your group. A one-page summary is attached. May I send you the full draft?\n\nThank you for your time,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar | anushree.revankar102@gmail.com"
+        "Dear {first},\n\nI'm writing once more about my note on the TrialBench label error.\n\nI graduate in June 2027, and I'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nThank you for your time,\nAnushree Revankar"
       ],
       "sent_steps": [
         {
@@ -274,13 +273,12 @@
           "sent_at_ist": "2026-11-17T13:00:29+05:30"
         }
       ],
-      "status": "paused",
+      "status": "active",
       "interval_days": 4,
       "step_attach": {
         "2": "Revankar_TrialBench_summary.pdf"
       },
-      "category": "paper",
-      "paused_from": "active"
+      "category": "paper"
     },
     {
       "id": "scheduled#professor_emails.md#15",
@@ -299,7 +297,7 @@
       "steps": [
         "Dear Prof. Ding,\n\nYour AI Health Lab's work on LLM hallucination and uncertainty quantification for agentic AI in healthcare stood out to me. Making agents trustworthy enough for medicine is one of the most important problems in the field right now.\n\nI'm a final-year Computer Engineering student in Mumbai (honours in Data Science & AI, CGPA 9.1). At my HTL internship I build LLM tools end to end, including PreQue AI, a Claude-powered app with semantic search and a feedback loop that learns from corrections. I've also built RAG pipelines and multi-agent systems, and I care a lot about evaluation and explainability.\n\nI'd love to contribute to your lab remotely, for example on evaluation pipelines, uncertainty experiments or clinical-text tooling. I'm happy to start with a small, well-defined task.\n\nWould you be open to a short conversation at a time that suits you?\n\nWarm regards,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar",
         "Dear {first},\n\nI'm following up on my email about a remote research internship in your lab. I'm happy to start with any small task, like cleaning a dataset or reproducing a result from one of your papers.\n\nThank you for your time,\nAnushree Revankar",
-        "Dear {first},\n\nA short update since my last email. I've finished a paper on predicting clinical-trial approval with the TrialBench benchmark. Every model I built, from random forests to a multimodal network with ClinicalBERT and ChemBERTa, got stuck at about 0.57 AUROC. When I checked the data, I found that the popular Hugging Face copy of TrialBench matches labels to trials by row order, so the labels are scrambled: only 51.5% match the official ones. With the correct labels, a simple LightGBM model reaches 0.773 AUROC. I also found that almost half of the \"failed\" trials were stopped for recruitment or business reasons, not because the drug failed.\n\nI'm looking for a professor to guide me in finishing the paper and choosing where to publish, and I'd be glad to work on it with your group. A one-page summary is attached. May I send you the full draft?\n\nThank you for your time,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar | anushree.revankar102@gmail.com"
+        "Dear {first},\n\nI'm writing once more about my note on the TrialBench label error.\n\nI graduate in June 2027, and I'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nThank you for your time,\nAnushree Revankar"
       ],
       "sent_steps": [
         {
@@ -313,13 +311,12 @@
           "sent_at_ist": "2026-11-17T13:01:26+05:30"
         }
       ],
-      "status": "paused",
+      "status": "active",
       "interval_days": 4,
       "step_attach": {
         "2": "Revankar_TrialBench_summary.pdf"
       },
-      "category": "paper",
-      "paused_from": "active"
+      "category": "paper"
     },
     {
       "id": "scheduled#professor_emails.md#16",
@@ -969,8 +966,7 @@
       "message_id": "<179512010334.2220.14754750123650420964@gmail.com>",
       "steps": [
         "Dear Prof. Ghassemi,\n\nYour group's work on robust and fair machine learning for health shows how much the data behind a clinical model matters. I'd value your view on a problem I found in a widely used clinical-trial benchmark.\n\nI'm a final-year Computer Engineering student in Mumbai (honours in Data Science & AI, CGPA 9.1). I've written a paper on predicting clinical-trial approval with the TrialBench benchmark. Every model I built, from random forests to a multimodal network with ClinicalBERT and ChemBERTa, got stuck at about 0.57 AUROC. When I checked the data, I found that the popular Hugging Face copy of TrialBench matches labels to trials by row order, so the labels are scrambled: only 51.5% match the official ones. With the correct labels, a simple LightGBM model reaches 0.773 AUROC. I also found that almost half of the \"failed\" trials were stopped for recruitment or business reasons, not because the drug failed.\n\nThe paper and code are complete. I'm looking for a professor to guide me in finishing it and choosing where to publish, and I'd be glad to have you as a co-author. A one-page summary is attached.\n\nWould you be open to a short call, or may I send you the full draft?\n\nThank you for your time,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar | anushree.revankar102@gmail.com",
-        "Dear {first},\n\nI'm following up on my note about the TrialBench label error. I'd be happy to send the full paper and code, or to join a short call at any time that suits you.\n\nThank you,\nAnushree Revankar",
-        "Dear {first},\n\nOne last short note. If you don't have time to take this on, could you suggest a colleague or student working on clinical-trial or health data whom I could contact? I'd really appreciate it.\n\nThank you,\nAnushree Revankar"
+        "Dear {first},\n\nI'm writing once more about my note on the TrialBench label error.\n\nI graduate in June 2027, and I'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nThank you for your time,\nAnushree Revankar"
       ],
       "step_attach": {
         "0": "Revankar_TrialBench_summary.pdf"
@@ -982,11 +978,10 @@
           "sent_at_ist": "2026-11-20T01:59:32+05:30"
         }
       ],
-      "status": "paused",
+      "status": "active",
       "interval_days": 4,
       "university": "MIT",
-      "category": "paper",
-      "paused_from": "active"
+      "category": "paper"
     },
     {
       "id": "scheduled#trialbench_paper#cw2384@columbia.edu",
@@ -1004,8 +999,7 @@
       "message_id": "<179503384244.2194.3625496900773608223@gmail.com>",
       "steps": [
         "Dear Prof. Weng,\n\nYour work on clinical trial eligibility criteria and making trial data computable is very close to what I have been studying. I'd value your view on a problem I found in a widely used clinical-trial benchmark.\n\nI'm a final-year Computer Engineering student in Mumbai (honours in Data Science & AI, CGPA 9.1). I've written a paper on predicting clinical-trial approval with the TrialBench benchmark. Every model I built, from random forests to a multimodal network with ClinicalBERT and ChemBERTa, got stuck at about 0.57 AUROC. When I checked the data, I found that the popular Hugging Face copy of TrialBench matches labels to trials by row order, so the labels are scrambled: only 51.5% match the official ones. With the correct labels, a simple LightGBM model reaches 0.773 AUROC. I also found that almost half of the \"failed\" trials were stopped for recruitment or business reasons, not because the drug failed.\n\nThe paper and code are complete. I'm looking for a professor to guide me in finishing it and choosing where to publish, and I'd be glad to have you as a co-author. A one-page summary is attached.\n\nWould you be open to a short call, or may I send you the full draft?\n\nThank you for your time,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar | anushree.revankar102@gmail.com",
-        "Dear {first},\n\nI'm following up on my note about the TrialBench label error. I'd be happy to send the full paper and code, or to join a short call at any time that suits you.\n\nThank you,\nAnushree Revankar",
-        "Dear {first},\n\nOne last short note. If you don't have time to take this on, could you suggest a colleague or student working on clinical-trial or health data whom I could contact? I'd really appreciate it.\n\nThank you,\nAnushree Revankar"
+        "Dear {first},\n\nI'm writing once more about my note on the TrialBench label error.\n\nI graduate in June 2027, and I'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nThank you for your time,\nAnushree Revankar"
       ],
       "step_attach": {
         "0": "Revankar_TrialBench_summary.pdf"
@@ -1017,11 +1011,10 @@
           "sent_at_ist": "2026-11-19T02:01:32+05:30"
         }
       ],
-      "status": "paused",
+      "status": "active",
       "interval_days": 4,
       "university": "Columbia",
-      "category": "paper",
-      "paused_from": "active"
+      "category": "paper"
     },
     {
       "id": "scheduled#trialbench_paper#few2001@med.cornell.edu",
@@ -1039,8 +1032,7 @@
       "message_id": "<179503389227.2194.17826152183812274666@gmail.com>",
       "steps": [
         "Dear Prof. Wang,\n\nI read about your team's recent work on AI for clinical trial design. I'd value your view on a problem I found in a widely used clinical-trial benchmark.\n\nI'm a final-year Computer Engineering student in Mumbai (honours in Data Science & AI, CGPA 9.1). I've written a paper on predicting clinical-trial approval with the TrialBench benchmark. Every model I built, from random forests to a multimodal network with ClinicalBERT and ChemBERTa, got stuck at about 0.57 AUROC. When I checked the data, I found that the popular Hugging Face copy of TrialBench matches labels to trials by row order, so the labels are scrambled: only 51.5% match the official ones. With the correct labels, a simple LightGBM model reaches 0.773 AUROC. I also found that almost half of the \"failed\" trials were stopped for recruitment or business reasons, not because the drug failed.\n\nThe paper and code are complete. I'm looking for a professor to guide me in finishing it and choosing where to publish, and I'd be glad to have you as a co-author. A one-page summary is attached.\n\nWould you be open to a short call, or may I send you the full draft?\n\nThank you for your time,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar | anushree.revankar102@gmail.com",
-        "Dear {first},\n\nI'm following up on my note about the TrialBench label error. I'd be happy to send the full paper and code, or to join a short call at any time that suits you.\n\nThank you,\nAnushree Revankar",
-        "Dear {first},\n\nOne last short note. If you don't have time to take this on, could you suggest a colleague or student working on clinical-trial or health data whom I could contact? I'd really appreciate it.\n\nThank you,\nAnushree Revankar"
+        "Dear {first},\n\nI'm writing once more about my note on the TrialBench label error.\n\nI graduate in June 2027, and I'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nThank you for your time,\nAnushree Revankar"
       ],
       "step_attach": {
         "0": "Revankar_TrialBench_summary.pdf"
@@ -1052,11 +1044,10 @@
           "sent_at_ist": "2026-11-19T02:02:41+05:30"
         }
       ],
-      "status": "paused",
+      "status": "active",
       "interval_days": 4,
       "university": "Weill Cornell",
-      "category": "paper",
-      "paused_from": "active"
+      "category": "paper"
     },
     {
       "id": "scheduled#trialbench_paper#qlong@pennmedicine.upenn.edu",
@@ -1074,8 +1065,7 @@
       "message_id": "<179503396101.2194.8442554604240429209@gmail.com>",
       "steps": [
         "Dear Prof. Long,\n\nYour work on statistical and machine learning methods for precision medicine, including clinical trials and missing data, is very close to what I have been studying. I'd value your view on a problem I found in a widely used clinical-trial benchmark.\n\nI'm a final-year Computer Engineering student in Mumbai (honours in Data Science & AI, CGPA 9.1). I've written a paper on predicting clinical-trial approval with the TrialBench benchmark. Every model I built, from random forests to a multimodal network with ClinicalBERT and ChemBERTa, got stuck at about 0.57 AUROC. When I checked the data, I found that the popular Hugging Face copy of TrialBench matches labels to trials by row order, so the labels are scrambled: only 51.5% match the official ones. With the correct labels, a simple LightGBM model reaches 0.773 AUROC. I also found that almost half of the \"failed\" trials were stopped for recruitment or business reasons, not because the drug failed.\n\nThe paper and code are complete. I'm looking for a professor to guide me in finishing it and choosing where to publish, and I'd be glad to have you as a co-author. A one-page summary is attached.\n\nWould you be open to a short call, or may I send you the full draft?\n\nThank you for your time,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar | anushree.revankar102@gmail.com",
-        "Dear {first},\n\nI'm following up on my note about the TrialBench label error. I'd be happy to send the full paper and code, or to join a short call at any time that suits you.\n\nThank you,\nAnushree Revankar",
-        "Dear {first},\n\nOne last short note. If you don't have time to take this on, could you suggest a colleague or student working on clinical-trial or health data whom I could contact? I'd really appreciate it.\n\nThank you,\nAnushree Revankar"
+        "Dear {first},\n\nI'm writing once more about my note on the TrialBench label error.\n\nI graduate in June 2027, and I'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nThank you for your time,\nAnushree Revankar"
       ],
       "step_attach": {
         "0": "Revankar_TrialBench_summary.pdf"
@@ -1087,11 +1077,10 @@
           "sent_at_ist": "2026-11-19T02:03:35+05:30"
         }
       ],
-      "status": "paused",
+      "status": "active",
       "interval_days": 4,
       "university": "Penn",
-      "category": "paper",
-      "paused_from": "active"
+      "category": "paper"
     },
     {
       "id": "scheduled#trialbench_paper#rajeshr@cs.nyu.edu",
@@ -1109,8 +1098,7 @@
       "message_id": "<179503401579.2194.17216804803577676909@gmail.com>",
       "steps": [
         "Dear Prof. Ranganath,\n\nYour work on machine learning for healthcare and causal inference is very close to what I have been studying. I'd value your view on a problem I found in a widely used clinical-trial benchmark.\n\nI'm a final-year Computer Engineering student in Mumbai (honours in Data Science & AI, CGPA 9.1). I've written a paper on predicting clinical-trial approval with the TrialBench benchmark. Every model I built, from random forests to a multimodal network with ClinicalBERT and ChemBERTa, got stuck at about 0.57 AUROC. When I checked the data, I found that the popular Hugging Face copy of TrialBench matches labels to trials by row order, so the labels are scrambled: only 51.5% match the official ones. With the correct labels, a simple LightGBM model reaches 0.773 AUROC. I also found that almost half of the \"failed\" trials were stopped for recruitment or business reasons, not because the drug failed.\n\nThe paper and code are complete. I'm looking for a professor to guide me in finishing it and choosing where to publish, and I'd be glad to have you as a co-author. A one-page summary is attached.\n\nWould you be open to a short call, or may I send you the full draft?\n\nThank you for your time,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar | anushree.revankar102@gmail.com",
-        "Dear {first},\n\nI'm following up on my note about the TrialBench label error. I'd be happy to send the full paper and code, or to join a short call at any time that suits you.\n\nThank you,\nAnushree Revankar",
-        "Dear {first},\n\nOne last short note. If you don't have time to take this on, could you suggest a colleague or student working on clinical-trial or health data whom I could contact? I'd really appreciate it.\n\nThank you,\nAnushree Revankar"
+        "Dear {first},\n\nI'm writing once more about my note on the TrialBench label error.\n\nI graduate in June 2027, and I'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nThank you for your time,\nAnushree Revankar"
       ],
       "step_attach": {
         "0": "Revankar_TrialBench_summary.pdf"
@@ -1122,11 +1110,10 @@
           "sent_at_ist": "2026-11-19T02:04:56+05:30"
         }
       ],
-      "status": "paused",
+      "status": "active",
       "interval_days": 4,
       "university": "NYU",
-      "category": "paper",
-      "paused_from": "active"
+      "category": "paper"
     },
     {
       "id": "scheduled#trialbench_paper#wiensj@umich.edu",
@@ -1144,8 +1131,7 @@
       "message_id": "<179512017335.2220.12503680594135309787@gmail.com>",
       "steps": [
         "Dear Prof. Wiens,\n\nYour work on machine learning for clinical data, and on what it takes for clinical models to hold up in practice, is very close to what I have been studying. I'd value your view on a problem I found in a widely used clinical-trial benchmark.\n\nI'm a final-year Computer Engineering student in Mumbai (honours in Data Science & AI, CGPA 9.1). I've written a paper on predicting clinical-trial approval with the TrialBench benchmark. Every model I built, from random forests to a multimodal network with ClinicalBERT and ChemBERTa, got stuck at about 0.57 AUROC. When I checked the data, I found that the popular Hugging Face copy of TrialBench matches labels to trials by row order, so the labels are scrambled: only 51.5% match the official ones. With the correct labels, a simple LightGBM model reaches 0.773 AUROC. I also found that almost half of the \"failed\" trials were stopped for recruitment or business reasons, not because the drug failed.\n\nThe paper and code are complete. I'm looking for a professor to guide me in finishing it and choosing where to publish, and I'd be glad to have you as a co-author. A one-page summary is attached.\n\nWould you be open to a short call, or may I send you the full draft?\n\nThank you for your time,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar | anushree.revankar102@gmail.com",
-        "Dear {first},\n\nI'm following up on my note about the TrialBench label error. I'd be happy to send the full paper and code, or to join a short call at any time that suits you.\n\nThank you,\nAnushree Revankar",
-        "Dear {first},\n\nOne last short note. If you don't have time to take this on, could you suggest a colleague or student working on clinical-trial or health data whom I could contact? I'd really appreciate it.\n\nThank you,\nAnushree Revankar"
+        "Dear {first},\n\nI'm writing once more about my note on the TrialBench label error.\n\nI graduate in June 2027, and I'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nThank you for your time,\nAnushree Revankar"
       ],
       "step_attach": {
         "0": "Revankar_TrialBench_summary.pdf"
@@ -1157,11 +1143,10 @@
           "sent_at_ist": "2026-11-20T02:00:24+05:30"
         }
       ],
-      "status": "paused",
+      "status": "active",
       "interval_days": 4,
       "university": "Michigan",
-      "category": "paper",
-      "paused_from": "active"
+      "category": "paper"
     },
     {
       "id": "scheduled#trialbench_paper#amalaa@berkeley.edu",
@@ -1180,7 +1165,7 @@
       "steps": [
         "Dear Prof. Alaa,\n\nYour work on machine learning for precision medicine and on making valid predictions about patient outcomes is very close to what I have been studying. I'd value your view on a problem I found in a widely used clinical-trial benchmark.\n\nI'm a final-year Computer Engineering student in Mumbai (honours in Data Science & AI, CGPA 9.1). I've written a paper on predicting clinical-trial approval with the TrialBench benchmark. Every model I built, from random forests to a multimodal network with ClinicalBERT and ChemBERTa, got stuck at about 0.57 AUROC. When I checked the data, I found that the popular Hugging Face copy of TrialBench matches labels to trials by row order, so the labels are scrambled: only 51.5% match the official ones. With the correct labels, a simple LightGBM model reaches 0.773 AUROC. I also found that almost half of the \"failed\" trials were stopped for recruitment or business reasons, not because the drug failed.\n\nThe paper and code are complete. I'm looking for a professor to guide me in finishing it and choosing where to publish, and I'd be glad to have you as a co-author. A one-page summary is attached.\n\nWould you be open to a short call, or may I send you the full draft?\n\nThank you for your time,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar | anushree.revankar102@gmail.com",
         "Dear {first},\n\nI'm following up on my note about the TrialBench label error. I'd be happy to send the full paper and code, or to join a short call at any time that suits you.\n\nThank you,\nAnushree Revankar",
-        "Dear {first},\n\nOne last short note. If you don't have time to take this on, could you suggest a colleague or student working on clinical-trial or health data whom I could contact? I'd really appreciate it.\n\nThank you,\nAnushree Revankar"
+        "Dear {first},\n\nI'm writing once more about my note on the TrialBench label error.\n\nI graduate in June 2027, and I'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nThank you for your time,\nAnushree Revankar"
       ],
       "step_attach": {
         "0": "Revankar_TrialBench_summary.pdf"
@@ -1197,11 +1182,10 @@
           "sent_at_ist": "2026-11-24T05:19:46+05:30"
         }
       ],
-      "status": "paused",
+      "status": "active",
       "interval_days": 4,
       "university": "UC Berkeley",
-      "category": "paper",
-      "paused_from": "active"
+      "category": "paper"
     },
     {
       "id": "scheduled#trialbench_paper#anna.goldenberg@sickkids.ca",
@@ -1254,8 +1238,7 @@
       "message_id": "<179496982423.282.1690523258750716254@gmail.com>",
       "steps": [
         "Dear Prof. Rätsch,\n\nYour group's work on machine learning for biomedical and clinical data is very close to what I have been studying. I'd value your view on a problem I found in a widely used clinical-trial benchmark.\n\nI'm a final-year Computer Engineering student in Mumbai (honours in Data Science & AI, CGPA 9.1). I've written a paper on predicting clinical-trial approval with the TrialBench benchmark. Every model I built, from random forests to a multimodal network with ClinicalBERT and ChemBERTa, got stuck at about 0.57 AUROC. When I checked the data, I found that the popular Hugging Face copy of TrialBench matches labels to trials by row order, so the labels are scrambled: only 51.5% match the official ones. With the correct labels, a simple LightGBM model reaches 0.773 AUROC. I also found that almost half of the \"failed\" trials were stopped for recruitment or business reasons, not because the drug failed.\n\nThe paper and code are complete. I'm looking for a professor to guide me in finishing it and choosing where to publish, and I'd be glad to have you as a co-author. A one-page summary is attached.\n\nWould you be open to a short call, or may I send you the full draft?\n\nThank you for your time,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar | anushree.revankar102@gmail.com",
-        "Dear {first},\n\nI'm following up on my note about the TrialBench label error. I'd be happy to send the full paper and code, or to join a short call at any time that suits you.\n\nThank you,\nAnushree Revankar",
-        "Dear {first},\n\nOne last short note. If you don't have time to take this on, could you suggest a colleague or student working on clinical-trial or health data whom I could contact? I'd really appreciate it.\n\nThank you,\nAnushree Revankar"
+        "Dear {first},\n\nI'm writing once more about my note on the TrialBench label error.\n\nI graduate in June 2027, and I'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nThank you for your time,\nAnushree Revankar"
       ],
       "step_attach": {
         "0": "Revankar_TrialBench_summary.pdf"
@@ -1267,11 +1250,10 @@
           "sent_at_ist": "2026-11-18T08:15:02+05:30"
         }
       ],
-      "status": "paused",
+      "status": "active",
       "interval_days": 4,
       "university": "ETH Zurich",
-      "category": "paper",
-      "paused_from": "active"
+      "category": "paper"
     },
     {
       "id": "scheduled#trialbench_paper#ian.simpson@ed.ac.uk",
@@ -1289,8 +1271,7 @@
       "message_id": "<179496990695.282.17577964885215171141@gmail.com>",
       "steps": [
         "Dear Prof. Simpson,\n\nYour work in biomedical informatics and AI for biomedical innovation is very close to what I have been studying. I'd value your view on a problem I found in a widely used clinical-trial benchmark.\n\nI'm a final-year Computer Engineering student in Mumbai (honours in Data Science & AI, CGPA 9.1). I've written a paper on predicting clinical-trial approval with the TrialBench benchmark. Every model I built, from random forests to a multimodal network with ClinicalBERT and ChemBERTa, got stuck at about 0.57 AUROC. When I checked the data, I found that the popular Hugging Face copy of TrialBench matches labels to trials by row order, so the labels are scrambled: only 51.5% match the official ones. With the correct labels, a simple LightGBM model reaches 0.773 AUROC. I also found that almost half of the \"failed\" trials were stopped for recruitment or business reasons, not because the drug failed.\n\nThe paper and code are complete. I'm looking for a professor to guide me in finishing it and choosing where to publish, and I'd be glad to have you as a co-author. A one-page summary is attached.\n\nWould you be open to a short call, or may I send you the full draft?\n\nThank you for your time,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar | anushree.revankar102@gmail.com",
-        "Dear {first},\n\nI'm following up on my note about the TrialBench label error. I'd be happy to send the full paper and code, or to join a short call at any time that suits you.\n\nThank you,\nAnushree Revankar",
-        "Dear {first},\n\nOne last short note. If you don't have time to take this on, could you suggest a colleague or student working on clinical-trial or health data whom I could contact? I'd really appreciate it.\n\nThank you,\nAnushree Revankar"
+        "Dear {first},\n\nI'm writing once more about my note on the TrialBench label error.\n\nI graduate in June 2027, and I'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nThank you for your time,\nAnushree Revankar"
       ],
       "step_attach": {
         "0": "Revankar_TrialBench_summary.pdf"
@@ -1302,11 +1283,10 @@
           "sent_at_ist": "2026-11-18T08:15:53+05:30"
         }
       ],
-      "status": "paused",
+      "status": "active",
       "interval_days": 4,
       "university": "Edinburgh",
-      "category": "paper",
-      "paused_from": "active"
+      "category": "paper"
     },
     {
       "id": "scheduled#trialbench_paper#v.cornelius@imperial.ac.uk",
@@ -1327,8 +1307,7 @@
       },
       "steps": [
         "Dear Prof. Cornelius,\n\nYour work on clinical-trial design, including using causal machine learning to find which patients a treatment helps, shows how much the quality of trial data matters. I'd value your view on a problem I found in a widely used clinical-trial benchmark.\n\nI'm a final-year Computer Engineering student in Mumbai (honours in Data Science & AI, CGPA 9.1). I've written a paper on predicting clinical-trial approval with the TrialBench benchmark. Every model I built, from random forests to a multimodal network with ClinicalBERT and ChemBERTa, got stuck at about 0.57 AUROC. When I checked the data, I found that the popular Hugging Face copy of TrialBench matches labels to trials by row order, so the labels are scrambled: only 51.5% match the official ones. With the correct labels, a simple LightGBM model reaches 0.773 AUROC. I also found that almost half of the \"failed\" trials were stopped for recruitment or business reasons, not because the drug failed.\n\nThe paper and code are complete. I'm looking for a professor to guide me in finishing it and choosing where to publish, and I'd be glad to have you as a co-author. A one-page summary is attached.\n\nWould you be open to a short call, or may I send you the full draft?\n\nThank you for your time,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar | anushree.revankar102@gmail.com",
-        "Dear {first},\n\nI'm following up on my note about the TrialBench label error. I'd be happy to send the full paper and code, or to join a short call at any time that suits you.\n\nThank you,\nAnushree Revankar",
-        "Dear {first},\n\nOne last short note. If you don't have time to take this on, could you suggest a colleague or student working on clinical-trial or health data whom I could contact? I'd really appreciate it.\n\nThank you,\nAnushree Revankar"
+        "Dear {first},\n\nI'm writing once more about my note on the TrialBench label error.\n\nI graduate in June 2027, and I'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nThank you for your time,\nAnushree Revankar"
       ],
       "sent_steps": [
         {
@@ -1337,11 +1316,10 @@
           "sent_at_ist": "2026-11-19T08:44:37+05:30"
         }
       ],
-      "status": "paused",
+      "status": "active",
       "interval_days": 4,
       "university": "Imperial College London",
-      "category": "paper",
-      "paused_from": "active"
+      "category": "paper"
     },
     {
       "id": "scheduled#trialbench_paper#tcai@hsph.harvard.edu",
@@ -1362,8 +1340,7 @@
       },
       "steps": [
         "Dear Prof. Cai,\n\nYour group's statistical and machine learning methods for clinical trials and real-world evidence show how much the data behind a trial model matters. I'd value your view on a problem I found in a widely used clinical-trial benchmark.\n\nI'm a final-year Computer Engineering student in Mumbai (honours in Data Science & AI, CGPA 9.1). I've written a paper on predicting clinical-trial approval with the TrialBench benchmark. Every model I built, from random forests to a multimodal network with ClinicalBERT and ChemBERTa, got stuck at about 0.57 AUROC. When I checked the data, I found that the popular Hugging Face copy of TrialBench matches labels to trials by row order, so the labels are scrambled: only 51.5% match the official ones. With the correct labels, a simple LightGBM model reaches 0.773 AUROC. I also found that almost half of the \"failed\" trials were stopped for recruitment or business reasons, not because the drug failed.\n\nThe paper and code are complete. I'm looking for a professor to guide me in finishing it and choosing where to publish, and I'd be glad to have you as a co-author. A one-page summary is attached.\n\nWould you be open to a short call, or may I send you the full draft?\n\nThank you for your time,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar | anushree.revankar102@gmail.com",
-        "Dear {first},\n\nI'm following up on my note about the TrialBench label error. I'd be happy to send the full paper and code, or to join a short call at any time that suits you.\n\nThank you,\nAnushree Revankar",
-        "Dear {first},\n\nOne last short note. If you don't have time to take this on, could you suggest a colleague or student working on clinical-trial or health data whom I could contact? I'd really appreciate it.\n\nThank you,\nAnushree Revankar"
+        "Dear {first},\n\nI'm writing once more about my note on the TrialBench label error.\n\nI graduate in June 2027, and I'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nThank you for your time,\nAnushree Revankar"
       ],
       "sent_steps": [
         {
@@ -1372,11 +1349,10 @@
           "sent_at_ist": "2026-11-21T08:56:29+05:30"
         }
       ],
-      "status": "paused",
+      "status": "active",
       "interval_days": 4,
       "university": "Harvard (Chan School / HMS)",
-      "category": "paper",
-      "paused_from": "active"
+      "category": "paper"
     },
     {
       "id": "scheduled#trialbench_paper#pmueller@math.utexas.edu",
@@ -1397,8 +1373,7 @@
       },
       "steps": [
         "Dear Prof. Müller,\n\nYour work on Bayesian methods in biostatistics makes you the kind of person who would care about how reliable the labels in a clinical-trial data set are. I'd value your view on a problem I found in a widely used benchmark.\n\nI'm a final-year Computer Engineering student in Mumbai (honours in Data Science & AI, CGPA 9.1). I've written a paper on predicting clinical-trial approval with the TrialBench benchmark. Every model I built, from random forests to a multimodal network with ClinicalBERT and ChemBERTa, got stuck at about 0.57 AUROC. When I checked the data, I found that the popular Hugging Face copy of TrialBench matches labels to trials by row order, so the labels are scrambled: only 51.5% match the official ones. With the correct labels, a simple LightGBM model reaches 0.773 AUROC. I also found that almost half of the \"failed\" trials were stopped for recruitment or business reasons, not because the drug failed.\n\nThe paper and code are complete. I'm looking for a professor to guide me in finishing it and choosing where to publish, and I'd be glad to have you as a co-author. A one-page summary is attached.\n\nWould you be open to a short call, or may I send you the full draft?\n\nThank you for your time,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar | anushree.revankar102@gmail.com",
-        "Dear {first},\n\nI'm following up on my note about the TrialBench label error. I'd be happy to send the full paper and code, or to join a short call at any time that suits you.\n\nThank you,\nAnushree Revankar",
-        "Dear {first},\n\nOne last short note. If you don't have time to take this on, could you suggest a colleague or student working on clinical-trial or health data whom I could contact? I'd really appreciate it.\n\nThank you,\nAnushree Revankar"
+        "Dear {first},\n\nI'm writing once more about my note on the TrialBench label error.\n\nI graduate in June 2027, and I'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nThank you for your time,\nAnushree Revankar"
       ],
       "sent_steps": [
         {
@@ -1407,11 +1382,10 @@
           "sent_at_ist": "2026-11-21T08:57:36+05:30"
         }
       ],
-      "status": "paused",
+      "status": "active",
       "interval_days": 4,
       "university": "UT Austin",
-      "category": "paper",
-      "paused_from": "active"
+      "category": "paper"
     },
     {
       "id": "scheduled#trialbench_paper#d.rizopoulos@erasmusmc.nl",
@@ -1432,8 +1406,7 @@
       },
       "steps": [
         "Dear Prof. Rizopoulos,\n\nYour work on joint models for biomarkers and patient outcomes in precision medicine shows how much the data behind a clinical model matters. I'd value your view on a problem I found in a widely used clinical-trial benchmark.\n\nI'm a final-year Computer Engineering student in Mumbai (honours in Data Science & AI, CGPA 9.1). I've written a paper on predicting clinical-trial approval with the TrialBench benchmark. Every model I built, from random forests to a multimodal network with ClinicalBERT and ChemBERTa, got stuck at about 0.57 AUROC. When I checked the data, I found that the popular Hugging Face copy of TrialBench matches labels to trials by row order, so the labels are scrambled: only 51.5% match the official ones. With the correct labels, a simple LightGBM model reaches 0.773 AUROC. I also found that almost half of the \"failed\" trials were stopped for recruitment or business reasons, not because the drug failed.\n\nThe paper and code are complete. I'm looking for a professor to guide me in finishing it and choosing where to publish, and I'd be glad to have you as a co-author. A one-page summary is attached.\n\nWould you be open to a short call, or may I send you the full draft?\n\nThank you for your time,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar | anushree.revankar102@gmail.com",
-        "Dear {first},\n\nI'm following up on my note about the TrialBench label error. I'd be happy to send the full paper and code, or to join a short call at any time that suits you.\n\nThank you,\nAnushree Revankar",
-        "Dear {first},\n\nOne last short note. If you don't have time to take this on, could you suggest a colleague or student working on clinical-trial or health data whom I could contact? I'd really appreciate it.\n\nThank you,\nAnushree Revankar"
+        "Dear {first},\n\nI'm writing once more about my note on the TrialBench label error.\n\nI graduate in June 2027, and I'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nThank you for your time,\nAnushree Revankar"
       ],
       "sent_steps": [
         {
@@ -1442,11 +1415,10 @@
           "sent_at_ist": "2026-11-19T08:45:49+05:30"
         }
       ],
-      "status": "paused",
+      "status": "active",
       "interval_days": 4,
       "university": "Erasmus University Rotterdam (Erasmus MC)",
-      "category": "paper",
-      "paused_from": "active"
+      "category": "paper"
     },
     {
       "id": "scheduled#trialbench_paper#s.denaxas@ucl.ac.uk",
@@ -1467,8 +1439,7 @@
       },
       "steps": [
         "Dear Prof. Denaxas,\n\nYour work in biomedical informatics and health data science shows how much the data behind a clinical model matters. I'd value your view on a problem I found in a widely used clinical-trial benchmark.\n\nI'm a final-year Computer Engineering student in Mumbai (honours in Data Science & AI, CGPA 9.1). I've written a paper on predicting clinical-trial approval with the TrialBench benchmark. Every model I built, from random forests to a multimodal network with ClinicalBERT and ChemBERTa, got stuck at about 0.57 AUROC. When I checked the data, I found that the popular Hugging Face copy of TrialBench matches labels to trials by row order, so the labels are scrambled: only 51.5% match the official ones. With the correct labels, a simple LightGBM model reaches 0.773 AUROC. I also found that almost half of the \"failed\" trials were stopped for recruitment or business reasons, not because the drug failed.\n\nThe paper and code are complete. I'm looking for a professor to guide me in finishing it and choosing where to publish, and I'd be glad to have you as a co-author. A one-page summary is attached.\n\nWould you be open to a short call, or may I send you the full draft?\n\nThank you for your time,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar | anushree.revankar102@gmail.com",
-        "Dear {first},\n\nI'm following up on my note about the TrialBench label error. I'd be happy to send the full paper and code, or to join a short call at any time that suits you.\n\nThank you,\nAnushree Revankar",
-        "Dear {first},\n\nOne last short note. If you don't have time to take this on, could you suggest a colleague or student working on clinical-trial or health data whom I could contact? I'd really appreciate it.\n\nThank you,\nAnushree Revankar"
+        "Dear {first},\n\nI'm writing once more about my note on the TrialBench label error.\n\nI graduate in June 2027, and I'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nThank you for your time,\nAnushree Revankar"
       ],
       "sent_steps": [
         {
@@ -1477,11 +1448,10 @@
           "sent_at_ist": "2026-11-19T08:47:00+05:30"
         }
       ],
-      "status": "paused",
+      "status": "active",
       "interval_days": 4,
       "university": "UCL",
-      "category": "paper",
-      "paused_from": "active"
+      "category": "paper"
     },
     {
       "id": "scheduled#trialbench_paper#ami.banerjee@ucl.ac.uk",
@@ -1502,8 +1472,7 @@
       },
       "steps": [
         "Dear Prof. Banerjee,\n\nYour work in clinical data science shows how much the data behind a clinical model matters. I'd value your view on a problem I found in a widely used clinical-trial benchmark.\n\nI'm a final-year Computer Engineering student in Mumbai (honours in Data Science & AI, CGPA 9.1). I've written a paper on predicting clinical-trial approval with the TrialBench benchmark. Every model I built, from random forests to a multimodal network with ClinicalBERT and ChemBERTa, got stuck at about 0.57 AUROC. When I checked the data, I found that the popular Hugging Face copy of TrialBench matches labels to trials by row order, so the labels are scrambled: only 51.5% match the official ones. With the correct labels, a simple LightGBM model reaches 0.773 AUROC. I also found that almost half of the \"failed\" trials were stopped for recruitment or business reasons, not because the drug failed.\n\nThe paper and code are complete. I'm looking for a professor to guide me in finishing it and choosing where to publish, and I'd be glad to have you as a co-author. A one-page summary is attached.\n\nWould you be open to a short call, or may I send you the full draft?\n\nThank you for your time,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar | anushree.revankar102@gmail.com",
-        "Dear {first},\n\nI'm following up on my note about the TrialBench label error. I'd be happy to send the full paper and code, or to join a short call at any time that suits you.\n\nThank you,\nAnushree Revankar",
-        "Dear {first},\n\nOne last short note. If you don't have time to take this on, could you suggest a colleague or student working on clinical-trial or health data whom I could contact? I'd really appreciate it.\n\nThank you,\nAnushree Revankar"
+        "Dear {first},\n\nI'm writing once more about my note on the TrialBench label error.\n\nI graduate in June 2027, and I'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nThank you for your time,\nAnushree Revankar"
       ],
       "sent_steps": [
         {
@@ -1512,11 +1481,10 @@
           "sent_at_ist": "2026-11-19T08:47:52+05:30"
         }
       ],
-      "status": "paused",
+      "status": "active",
       "interval_days": 4,
       "university": "UCL",
-      "category": "paper",
-      "paused_from": "active"
+      "category": "paper"
     },
     {
       "id": "scheduled#trialbench_paper#pfbaldi@uci.edu",
@@ -1537,8 +1505,7 @@
       },
       "steps": [
         "Dear Prof. Baldi,\n\nYour group's work applying machine learning to biology and chemistry shows how much the data behind a model matters. I'd value your view on a problem I found in a widely used clinical-trial benchmark.\n\nI'm a final-year Computer Engineering student in Mumbai (honours in Data Science & AI, CGPA 9.1). I've written a paper on predicting clinical-trial approval with the TrialBench benchmark. Every model I built, from random forests to a multimodal network with ClinicalBERT and ChemBERTa, got stuck at about 0.57 AUROC. When I checked the data, I found that the popular Hugging Face copy of TrialBench matches labels to trials by row order, so the labels are scrambled: only 51.5% match the official ones. With the correct labels, a simple LightGBM model reaches 0.773 AUROC. I also found that almost half of the \"failed\" trials were stopped for recruitment or business reasons, not because the drug failed.\n\nThe paper and code are complete. I'm looking for a professor to guide me in finishing it and choosing where to publish, and I'd be glad to have you as a co-author. A one-page summary is attached.\n\nWould you be open to a short call, or may I send you the full draft?\n\nThank you for your time,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar | anushree.revankar102@gmail.com",
-        "Dear {first},\n\nI'm following up on my note about the TrialBench label error. I'd be happy to send the full paper and code, or to join a short call at any time that suits you.\n\nThank you,\nAnushree Revankar",
-        "Dear {first},\n\nOne last short note. If you don't have time to take this on, could you suggest a colleague or student working on clinical-trial or health data whom I could contact? I'd really appreciate it.\n\nThank you,\nAnushree Revankar"
+        "Dear {first},\n\nI'm writing once more about my note on the TrialBench label error.\n\nI graduate in June 2027, and I'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nThank you for your time,\nAnushree Revankar"
       ],
       "sent_steps": [
         {
@@ -1547,11 +1514,10 @@
           "sent_at_ist": "2026-11-21T08:59:06+05:30"
         }
       ],
-      "status": "paused",
+      "status": "active",
       "interval_days": 4,
       "university": "UC Irvine",
-      "category": "paper",
-      "paused_from": "active"
+      "category": "paper"
     },
     {
       "id": "scheduled#trialbench_paper#shivani_2221cs18@iitp.ac.in",
@@ -2892,6 +2858,99 @@
         "Dear SGFIN team,\n\nI'm a final-year Computer Engineering student at DJ Sanghvi College of Engineering in Mumbai (Honours in Data Science & AI), graduating in June 2027.\n\nI came across SGFIN's Research Analyst position in machine learning and AI, and your work on measuring companies' environmental and social performance from their data. I'm writing to ask whether I could work on a research project with the institute.\n\nA few things that may be relevant:\n\n- With a teammate, I'm writing a research paper on question-answering embeddings, testing them for finding clauses in legal contracts. It is a way of turning long documents into clear, readable features.\n- At my internship at HTL I built PreQue AI, an LLM app that reads company documents to fill in pre-qualification forms, using search over a vector store.\n- I found that a popular clinical-trial benchmark (TrialBench) had scrambled labels and wrote a paper auditing it.\n\nI graduate in June 2027 and would be glad to be considered for a Research Analyst role after that. Before then, I could also help remotely and part-time on a small project, for example pulling information out of company reports with LLMs.\n\nCould you let me know if this might be possible, or who would be the right person to speak to?\n\nMy resume is attached. Thank you for your time.\n\nBest regards,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar",
         "Dear SGFIN team,\n\nI'm following up on my note below in case it got buried. Even a short reply would mean a lot. Thank you!\n\nAnushree",
         "Dear SGFIN team,\n\nI know you're very busy, so this is my last note. If there is ever a project I could help with, I'd be really grateful to hear about it. Thank you again!\n\nAnushree"
+      ],
+      "sent_steps": [],
+      "status": "active",
+      "interval_days": 3,
+      "step_gaps": {
+        "1": 3,
+        "2": 3
+      },
+      "category": "professor"
+    },
+    {
+      "id": "scheduled#targetprofs#georgechen@cmu.edu",
+      "kind": "scheduled",
+      "first_email": true,
+      "company": "Assoc. Prof. George H. Chen (CMU Heinz)",
+      "first_name": "Prof. Chen",
+      "to": "georgechen@cmu.edu",
+      "subject": "Student from Mumbai: research projects in ML for health",
+      "first_sent": null,
+      "tz": "America/New_York",
+      "generic_inbox": false,
+      "suggested_person": "",
+      "person_email": "",
+      "message_id": null,
+      "step_attach": {
+        "0": "Anushree_Revankar_Resume.pdf"
+      },
+      "steps": [
+        "Dear Prof. Chen,\n\nI'm a final-year Computer Engineering student at DJ Sanghvi College of Engineering in Mumbai (Honours in Data Science & AI), graduating in June 2027.\n\nI read about your work on trustworthy machine learning for time-to-event prediction with health data, and your work with CoolCrop in India. It is close to what I care about:\n\n- I found that a popular clinical-trial benchmark (TrialBench) had scrambled labels and wrote a paper auditing it. With the correct labels, a simple LightGBM model went from about 0.57 to 0.77 AUROC.\n- I co-wrote a paper that scores ride-hailing risk from rainfall data during the monsoon in Indian cities, and checked those scores against reported flooding incidents.\n- At my internship at HTL I built PreQue AI, an LLM app with search over a vector store.\n\nI'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nMy resume is attached. Thank you for your time.\n\nBest regards,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar",
+        "Dear Prof. Chen,\n\nI'm following up on my note below in case it got buried. Even a short reply would mean a lot. Thank you!\n\nAnushree",
+        "Dear Prof. Chen,\n\nI know you're very busy, so this is my last note. If there is ever a project I could help with, or someone in your group I could talk to, I'd be really grateful. Thank you again!\n\nAnushree"
+      ],
+      "sent_steps": [],
+      "status": "active",
+      "interval_days": 3,
+      "step_gaps": {
+        "1": 3,
+        "2": 3
+      },
+      "category": "professor"
+    },
+    {
+      "id": "scheduled#targetprofs#yanliu.cs@usc.edu",
+      "kind": "scheduled",
+      "first_email": true,
+      "company": "Prof. Yan Liu (USC Melady Lab)",
+      "first_name": "Prof. Liu",
+      "to": "yanliu.cs@usc.edu",
+      "subject": "Student from Mumbai: research projects in time series and health ML",
+      "first_sent": null,
+      "tz": "America/Los_Angeles",
+      "generic_inbox": false,
+      "suggested_person": "",
+      "person_email": "",
+      "message_id": null,
+      "step_attach": {
+        "0": "Anushree_Revankar_Resume.pdf"
+      },
+      "steps": [
+        "Dear Prof. Liu,\n\nI'm a final-year Computer Engineering student at DJ Sanghvi College of Engineering in Mumbai (Honours in Data Science & AI), graduating in June 2027.\n\nI read about the Melady Lab's work on time series, spatiotemporal data and machine learning for health and sustainability. It is close to what I have been doing:\n\n- I co-wrote a paper that scores ride-hailing risk from rainfall data during the monsoon in Indian cities, and checked those scores against reported flooding incidents.\n- I found that a popular clinical-trial benchmark (TrialBench) had scrambled labels and wrote a paper auditing it.\n- At my internship at HTL I built PreQue AI, an LLM app with search over a vector store.\n\nI'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nMy resume is attached. Thank you for your time.\n\nBest regards,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar",
+        "Dear Prof. Liu,\n\nI'm following up on my note below in case it got buried. Even a short reply would mean a lot. Thank you!\n\nAnushree",
+        "Dear Prof. Liu,\n\nI know you're very busy, so this is my last note. If there is ever a project I could help with, or someone in your group I could talk to, I'd be really grateful. Thank you again!\n\nAnushree"
+      ],
+      "sent_steps": [],
+      "status": "active",
+      "interval_days": 3,
+      "step_gaps": {
+        "1": 3,
+        "2": 3
+      },
+      "category": "professor"
+    },
+    {
+      "id": "scheduled#targetprofs#jeyhan.lau@unimelb.edu.au",
+      "kind": "scheduled",
+      "first_email": true,
+      "company": "Assoc. Prof. Jey Han Lau (University of Melbourne)",
+      "first_name": "Prof. Lau",
+      "to": "jeyhan.lau@unimelb.edu.au",
+      "subject": "Student from Mumbai: research projects in legal NLP",
+      "first_sent": null,
+      "tz": "Australia/Melbourne",
+      "generic_inbox": false,
+      "suggested_person": "",
+      "person_email": "",
+      "message_id": null,
+      "step_attach": {
+        "0": "Anushree_Revankar_Resume.pdf"
+      },
+      "steps": [
+        "Dear Prof. Lau,\n\nI'm a final-year Computer Engineering student at DJ Sanghvi College of Engineering in Mumbai (Honours in Data Science & AI), graduating in June 2027.\n\nI read about your work on language models, especially classifying legal text and testing how robust models are. It is very close to what I have been doing:\n\n- With a teammate, I'm writing a research paper on question-answering embeddings, testing them for finding clauses in legal contracts (the CUAD dataset).\n- I found that a popular clinical-trial benchmark (TrialBench) had scrambled labels and wrote a paper auditing it, so I care a lot about whether evaluations can be trusted.\n- At my internship at HTL I built PreQue AI, an LLM app with search over a vector store.\n\nI'm looking for a research project I could contribute to: remotely and part-time now, or as a research assistant after I graduate. If there is any project in your group where an extra pair of hands would help, such as checking data, running baselines or evaluations, I would be really glad to help.\n\nMy resume is attached. Thank you for your time.\n\nBest regards,\nAnushree Revankar\ngithub.com/Anushre2005 | linkedin.com/in/anushree-revankar",
+        "Dear Prof. Lau,\n\nI'm following up on my note below in case it got buried. Even a short reply would mean a lot. Thank you!\n\nAnushree",
+        "Dear Prof. Lau,\n\nI know you're very busy, so this is my last note. If there is ever a project I could help with, or someone in your group I could talk to, I'd be really grateful. Thank you again!\n\nAnushree"
       ],
       "sent_steps": [],
       "status": "active",
