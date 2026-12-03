@@ -10,7 +10,7 @@
     "max_per_run": 4,
     "max_per_day": 40,
     "max_new_per_day": 30,
-    "paused": true,
+    "paused": false,
     "allow_shared_inboxes": [
       "hiring@opsfleet.com",
       "careers@proofline.sh",
@@ -3047,12 +3047,12 @@
       "first_name": "Prof. Chen",
       "to": "georgechen@cmu.edu",
       "subject": "Student from Mumbai: research projects in ML for health",
-      "first_sent": null,
+      "first_sent": "2026-12-03",
       "tz": "America/New_York",
       "generic_inbox": false,
       "suggested_person": "",
       "person_email": "",
-      "message_id": null,
+      "message_id": "<179632099571.20772.15059730475187220393@gmail.com>",
       "step_attach": {
         "0": "Anushree_Revankar_Resume.pdf"
       },
@@ -3061,7 +3061,13 @@
         "Dear Prof. Chen,\n\nI'm following up on my note below in case it got buried. Even a short reply would mean a lot. Thank you!\n\nAnushree",
         "Dear Prof. Chen,\n\nI know you're very busy, so this is my last note. If there is ever a project I could help with, or someone in your group I could talk to, I'd be really grateful. Thank you again!\n\nAnushree"
       ],
-      "sent_steps": [],
+      "sent_steps": [
+        {
+          "date": "2026-12-03",
+          "to": "georgechen@cmu.edu",
+          "sent_at_ist": "2026-12-03T23:33:19+05:30"
+        }
+      ],
       "status": "active",
       "interval_days": 3,
       "step_gaps": {
@@ -3078,12 +3084,12 @@
       "first_name": "Prof. Liu",
       "to": "yanliu.cs@usc.edu",
       "subject": "Student from Mumbai: research projects in time series and health ML",
-      "first_sent": null,
+      "first_sent": "2026-12-03",
       "tz": "America/Los_Angeles",
       "generic_inbox": false,
       "suggested_person": "",
       "person_email": "",
-      "message_id": null,
+      "message_id": "<179632099965.20772.14326976214262851269@gmail.com>",
       "step_attach": {
         "0": "Anushree_Revankar_Resume.pdf"
       },
@@ -3092,7 +3098,13 @@
         "Dear Prof. Liu,\n\nI'm following up on my note below in case it got buried. Even a short reply would mean a lot. Thank you!\n\nAnushree",
         "Dear Prof. Liu,\n\nI know you're very busy, so this is my last note. If there is ever a project I could help with, or someone in your group I could talk to, I'd be really grateful. Thank you again!\n\nAnushree"
       ],
-      "sent_steps": [],
+      "sent_steps": [
+        {
+          "date": "2026-12-03",
+          "to": "yanliu.cs@usc.edu",
+          "sent_at_ist": "2026-12-03T23:34:18+05:30"
+        }
+      ],
       "status": "active",
       "interval_days": 3,
       "step_gaps": {
@@ -3109,12 +3121,12 @@
       "first_name": "Prof. Lau",
       "to": "jeyhan.lau@unimelb.edu.au",
       "subject": "Student from Mumbai: research projects in legal NLP",
-      "first_sent": null,
+      "first_sent": "2026-12-04",
       "tz": "Australia/Melbourne",
       "generic_inbox": false,
       "suggested_person": "",
       "person_email": "",
-      "message_id": null,
+      "message_id": "<179632105874.20772.6320873651588316602@gmail.com>",
       "step_attach": {
         "0": "Anushree_Revankar_Resume.pdf"
       },
@@ -3123,7 +3135,13 @@
         "Dear Prof. Lau,\n\nI'm following up on my note below in case it got buried. Even a short reply would mean a lot. Thank you!\n\nAnushree",
         "Dear Prof. Lau,\n\nI know you're very busy, so this is my last note. If there is ever a project I could help with, or someone in your group I could talk to, I'd be really grateful. Thank you again!\n\nAnushree"
       ],
-      "sent_steps": [],
+      "sent_steps": [
+        {
+          "date": "2026-12-04",
+          "to": "jeyhan.lau@unimelb.edu.au",
+          "sent_at_ist": "2026-12-03T23:35:14+05:30"
+        }
+      ],
       "status": "active",
       "interval_days": 3,
       "step_gaps": {
@@ -3140,12 +3158,12 @@
       "first_name": "Prof. Carenini",
       "to": "carenini@cs.ubc.ca",
       "subject": "Student from Mumbai: research projects in NLP",
-      "first_sent": null,
+      "first_sent": "2026-12-03",
       "tz": "America/Vancouver",
       "generic_inbox": false,
       "suggested_person": "",
       "person_email": "",
-      "message_id": null,
+      "message_id": "<179632111428.20772.7555466743408799878@gmail.com>",
       "step_attach": {
         "0": "Anushree_Revankar_Resume.pdf"
       },
@@ -3154,7 +3172,13 @@
         "Dear Prof. Carenini,\n\nI'm following up on my note below in case it got buried. Even a short reply would mean a lot. Thank you!\n\nAnushree",
         "Dear Prof. Carenini,\n\nI know you're very busy, so this is my last note. If there is ever a project I could help with, or someone in your group I could talk to, I'd be really grateful. Thank you again!\n\nAnushree"
       ],
-      "sent_steps": [],
+      "sent_steps": [
+        {
+          "date": "2026-12-03",
+          "to": "carenini@cs.ubc.ca",
+          "sent_at_ist": "2026-12-03T23:36:31+05:30"
+        }
+      ],
       "status": "active",
       "interval_days": 3,
       "step_gaps": {
@@ -3171,12 +3195,12 @@
       "first_name": "Prof. Lauw",
       "to": "hadywlauw@smu.edu.sg",
       "subject": "Student from Mumbai: research projects in data mining and ML",
-      "first_sent": null,
+      "first_sent": "2026-12-04",
       "tz": "Asia/Singapore",
       "generic_inbox": false,
       "suggested_person": "",
       "person_email": "",
-      "message_id": null,
+      "message_id": "<179632119187.20772.15581918939516826776@gmail.com>",
       "step_attach": {
         "0": "Anushree_Revankar_Resume.pdf"
       },
@@ -3185,7 +3209,13 @@
         "Dear Prof. Lauw,\n\nI'm following up on my note below in case it got buried. Even a short reply would mean a lot. Thank you!\n\nAnushree",
         "Dear Prof. Lauw,\n\nI know you're very busy, so this is my last note. If there is ever a project I could help with, or someone in your group I could talk to, I'd be really grateful. Thank you again!\n\nAnushree"
       ],
-      "sent_steps": [],
+      "sent_steps": [
+        {
+          "date": "2026-12-04",
+          "to": "hadywlauw@smu.edu.sg",
+          "sent_at_ist": "2026-12-03T23:37:15+05:30"
+        }
+      ],
       "status": "active",
       "interval_days": 3,
       "step_gaps": {
@@ -3202,12 +3232,12 @@
       "first_name": "Prof. Ponzetto",
       "to": "ponzetto@uni-mannheim.de",
       "subject": "Student from Mumbai: research projects in NLP and enterprise data",
-      "first_sent": null,
+      "first_sent": "2026-12-03",
       "tz": "Europe/Berlin",
       "generic_inbox": false,
       "suggested_person": "",
       "person_email": "",
-      "message_id": null,
+      "message_id": "<179632123544.20772.7092812434990808565@gmail.com>",
       "step_attach": {
         "0": "Anushree_Revankar_Resume.pdf"
       },
@@ -3216,7 +3246,13 @@
         "Dear Prof. Ponzetto,\n\nI'm following up on my note below in case it got buried. Even a short reply would mean a lot. Thank you!\n\nAnushree",
         "Dear Prof. Ponzetto,\n\nI know you're very busy, so this is my last note. If there is ever a project I could help with, or someone in your group I could talk to, I'd be really grateful. Thank you again!\n\nAnushree"
       ],
-      "sent_steps": [],
+      "sent_steps": [
+        {
+          "date": "2026-12-03",
+          "to": "ponzetto@uni-mannheim.de",
+          "sent_at_ist": "2026-12-03T23:38:05+05:30"
+        }
+      ],
       "status": "active",
       "interval_days": 3,
       "step_gaps": {
