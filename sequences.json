@@ -21,7 +21,8 @@
       "hiring@sidekicklabs.com",
       "jobs@biobase.ai",
       "jobs@thisdot.co"
-    ]
+    ],
+    "send_all_once": true
   },
   "sequences": [
     {
