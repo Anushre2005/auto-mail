@@ -10,7 +10,7 @@
     "max_per_run": 4,
     "max_per_day": 40,
     "max_new_per_day": 30,
-    "paused": true,
+    "paused": false,
     "allow_shared_inboxes": [
       "hiring@opsfleet.com",
       "careers@proofline.sh",
@@ -234,9 +234,14 @@
           "date": "2026-11-17",
           "to": "marinka@hms.harvard.edu",
           "sent_at_ist": "2026-11-17T12:59:35+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "marinka@hms.harvard.edu",
+          "sent_at_ist": "2026-12-03T22:52:04+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 4,
       "step_attach": {
         "2": "Revankar_TrialBench_summary.pdf"
@@ -272,9 +277,14 @@
           "date": "2026-11-17",
           "to": "yuan.luo@northwestern.edu",
           "sent_at_ist": "2026-11-17T13:00:29+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "yuan.luo@northwestern.edu",
+          "sent_at_ist": "2026-12-03T22:53:18+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 4,
       "step_attach": {
         "2": "Revankar_TrialBench_summary.pdf"
@@ -310,9 +320,14 @@
           "date": "2026-11-17",
           "to": "ying.ding@ischool.utexas.edu",
           "sent_at_ist": "2026-11-17T13:01:26+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "ying.ding@ischool.utexas.edu",
+          "sent_at_ist": "2026-12-03T22:54:41+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 4,
       "step_attach": {
         "2": "Revankar_TrialBench_summary.pdf"
@@ -977,9 +992,14 @@
           "date": "2026-11-19",
           "to": "mghassem@mit.edu",
           "sent_at_ist": "2026-11-20T01:59:32+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "mghassem@mit.edu",
+          "sent_at_ist": "2026-12-03T22:56:05+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 4,
       "university": "MIT",
       "category": "paper"
@@ -1010,9 +1030,14 @@
           "date": "2026-11-18",
           "to": "cw2384@columbia.edu",
           "sent_at_ist": "2026-11-19T02:01:32+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "cw2384@columbia.edu",
+          "sent_at_ist": "2026-12-03T22:57:31+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 4,
       "university": "Columbia",
       "category": "paper"
@@ -1043,9 +1068,14 @@
           "date": "2026-11-18",
           "to": "few2001@med.cornell.edu",
           "sent_at_ist": "2026-11-19T02:02:41+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "few2001@med.cornell.edu",
+          "sent_at_ist": "2026-12-03T22:58:31+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 4,
       "university": "Weill Cornell",
       "category": "paper"
@@ -1076,9 +1106,14 @@
           "date": "2026-11-18",
           "to": "qlong@pennmedicine.upenn.edu",
           "sent_at_ist": "2026-11-19T02:03:35+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "qlong@pennmedicine.upenn.edu",
+          "sent_at_ist": "2026-12-03T22:59:30+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 4,
       "university": "Penn",
       "category": "paper"
@@ -1109,9 +1144,14 @@
           "date": "2026-11-18",
           "to": "rajeshr@cs.nyu.edu",
           "sent_at_ist": "2026-11-19T02:04:56+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "rajeshr@cs.nyu.edu",
+          "sent_at_ist": "2026-12-03T23:00:50+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 4,
       "university": "NYU",
       "category": "paper"
@@ -1142,9 +1182,14 @@
           "date": "2026-11-19",
           "to": "wiensj@umich.edu",
           "sent_at_ist": "2026-11-20T02:00:24+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "wiensj@umich.edu",
+          "sent_at_ist": "2026-12-03T23:02:03+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 4,
       "university": "Michigan",
       "category": "paper"
@@ -1181,9 +1226,14 @@
           "date": "2026-11-23",
           "to": "amalaa@berkeley.edu",
           "sent_at_ist": "2026-11-24T05:19:46+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "amalaa@berkeley.edu",
+          "sent_at_ist": "2026-12-03T23:03:17+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 4,
       "university": "UC Berkeley",
       "category": "paper"
@@ -1214,9 +1264,14 @@
           "date": "2026-11-20",
           "to": "anna.goldenberg@sickkids.ca",
           "sent_at_ist": "2026-11-20T10:38:50+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "anna.goldenberg@sickkids.ca",
+          "sent_at_ist": "2026-12-03T23:04:47+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 4,
       "university": "Toronto",
       "category": "paper"
@@ -1247,9 +1302,14 @@
           "date": "2026-11-18",
           "to": "raetsch@inf.ethz.ch",
           "sent_at_ist": "2026-11-18T08:15:02+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "raetsch@inf.ethz.ch",
+          "sent_at_ist": "2026-12-03T23:05:43+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 4,
       "university": "ETH Zurich",
       "category": "paper"
@@ -1280,9 +1340,14 @@
           "date": "2026-11-18",
           "to": "Ian.Simpson@ed.ac.uk",
           "sent_at_ist": "2026-11-18T08:15:53+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "Ian.Simpson@ed.ac.uk",
+          "sent_at_ist": "2026-12-03T23:07:16+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 4,
       "university": "Edinburgh",
       "category": "paper"
@@ -1313,9 +1378,14 @@
           "date": "2026-11-19",
           "to": "v.cornelius@imperial.ac.uk",
           "sent_at_ist": "2026-11-19T08:44:37+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "v.cornelius@imperial.ac.uk",
+          "sent_at_ist": "2026-12-03T23:08:40+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 4,
       "university": "Imperial College London",
       "category": "paper"
@@ -1346,9 +1416,14 @@
           "date": "2026-11-20",
           "to": "tcai@hsph.harvard.edu",
           "sent_at_ist": "2026-11-21T08:56:29+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "tcai@hsph.harvard.edu",
+          "sent_at_ist": "2026-12-03T23:09:40+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 4,
       "university": "Harvard (Chan School / HMS)",
       "category": "paper"
@@ -1379,9 +1454,14 @@
           "date": "2026-11-20",
           "to": "pmueller@math.utexas.edu",
           "sent_at_ist": "2026-11-21T08:57:36+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "pmueller@math.utexas.edu",
+          "sent_at_ist": "2026-12-03T23:10:43+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 4,
       "university": "UT Austin",
       "category": "paper"
@@ -1412,9 +1492,14 @@
           "date": "2026-11-19",
           "to": "d.rizopoulos@erasmusmc.nl",
           "sent_at_ist": "2026-11-19T08:45:49+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "d.rizopoulos@erasmusmc.nl",
+          "sent_at_ist": "2026-12-03T23:12:00+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 4,
       "university": "Erasmus University Rotterdam (Erasmus MC)",
       "category": "paper"
@@ -1445,9 +1530,14 @@
           "date": "2026-11-19",
           "to": "s.denaxas@ucl.ac.uk",
           "sent_at_ist": "2026-11-19T08:47:00+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "s.denaxas@ucl.ac.uk",
+          "sent_at_ist": "2026-12-03T23:13:21+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 4,
       "university": "UCL",
       "category": "paper"
@@ -1478,9 +1568,14 @@
           "date": "2026-11-19",
           "to": "ami.banerjee@ucl.ac.uk",
           "sent_at_ist": "2026-11-19T08:47:52+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "ami.banerjee@ucl.ac.uk",
+          "sent_at_ist": "2026-12-03T23:14:27+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 4,
       "university": "UCL",
       "category": "paper"
@@ -1511,9 +1606,14 @@
           "date": "2026-11-20",
           "to": "pfbaldi@uci.edu",
           "sent_at_ist": "2026-11-21T08:59:06+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "pfbaldi@uci.edu",
+          "sent_at_ist": "2026-12-03T23:16:01+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 4,
       "university": "UC Irvine",
       "category": "paper"
@@ -2226,9 +2326,14 @@
           "date": "2026-12-01",
           "to": "yjyang@cs.toronto.edu",
           "sent_at_ist": "2026-12-01T19:57:54+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "yjyang@cs.toronto.edu",
+          "sent_at_ist": "2026-12-03T23:17:42+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 2,
       "step_gaps": {
         "1": 2,
@@ -2470,6 +2575,11 @@
           "date": "2026-12-01",
           "to": "shubham9@stanford.edu",
           "sent_at_ist": "2026-12-01T20:09:43+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "shubham9@stanford.edu",
+          "sent_at_ist": "2026-12-03T23:18:54+05:30"
         }
       ],
       "status": "active",
@@ -2504,6 +2614,11 @@
           "date": "2026-12-01",
           "to": "vinitachimalgi@gmail.com",
           "sent_at_ist": "2026-12-01T20:10:35+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "vinitachimalgi@gmail.com",
+          "sent_at_ist": "2026-12-03T23:19:44+05:30"
         }
       ],
       "status": "active",
@@ -2538,6 +2653,11 @@
           "date": "2026-12-01",
           "to": "mehta.ashan@northeastern.edu",
           "sent_at_ist": "2026-12-01T20:11:27+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "mehta.ashan@northeastern.edu",
+          "sent_at_ist": "2026-12-03T23:21:00+05:30"
         }
       ],
       "status": "active",
@@ -2572,6 +2692,11 @@
           "date": "2026-12-01",
           "to": "vs3273@nyu.edu",
           "sent_at_ist": "2026-12-01T20:12:20+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "vs3273@nyu.edu",
+          "sent_at_ist": "2026-12-03T23:22:25+05:30"
         }
       ],
       "status": "active",
@@ -2640,6 +2765,11 @@
           "date": "2026-12-01",
           "to": "vikraantsharma123@gmail.com",
           "sent_at_ist": "2026-12-01T20:14:07+05:30"
+        },
+        {
+          "date": "2026-12-03",
+          "to": "vikraantsharma123@gmail.com",
+          "sent_at_ist": "2026-12-03T23:23:26+05:30"
         }
       ],
       "status": "active",
@@ -2658,12 +2788,12 @@
       "first_name": "Prof. Kan",
       "to": "knmnyn@nus.edu.sg",
       "subject": "Student from Mumbai: NUS Summer Research Internship 2027 (NLP, RAG)",
-      "first_sent": null,
+      "first_sent": "2026-12-04",
       "tz": "Asia/Singapore",
       "generic_inbox": false,
       "suggested_person": "",
       "person_email": "",
-      "message_id": null,
+      "message_id": "<179632040653.10492.14426064598455642822@gmail.com>",
       "step_attach": {
         "0": "Anushree_Revankar_Resume.pdf"
       },
@@ -2672,7 +2802,13 @@
         "Dear Prof. Kan,\n\nI'm following up on my note below in case it got buried. The internship deadline is 15 January, so even a short reply would help me a lot. Thank you!\n\nAnushree",
         "Dear Prof. Kan,\n\nI know you're very busy, so this is my last note. If you are open to me listing you as an advisor, or have any advice, I would be really grateful. Thank you again!\n\nAnushree"
       ],
-      "sent_steps": [],
+      "sent_steps": [
+        {
+          "date": "2026-12-04",
+          "to": "knmnyn@nus.edu.sg",
+          "sent_at_ist": "2026-12-03T23:24:52+05:30"
+        }
+      ],
       "status": "active",
       "interval_days": 2,
       "step_gaps": {
@@ -2689,12 +2825,12 @@
       "first_name": "Prof. Ng",
       "to": "nght@comp.nus.edu.sg",
       "subject": "Student from Mumbai: NUS Summer Research Internship 2027 / research assistant (NLP)",
-      "first_sent": null,
+      "first_sent": "2026-12-04",
       "tz": "Asia/Singapore",
       "generic_inbox": false,
       "suggested_person": "",
       "person_email": "",
-      "message_id": null,
+      "message_id": "<179632049250.10492.14889397244956955439@gmail.com>",
       "step_attach": {
         "0": "Anushree_Revankar_Resume.pdf"
       },
@@ -2703,7 +2839,13 @@
         "Dear Prof. Ng,\n\nI'm following up on my note below in case it got buried. The internship deadline is 15 January, so even a short reply would help me a lot. Thank you!\n\nAnushree",
         "Dear Prof. Ng,\n\nI know you're very busy, so this is my last note. If you are open to me listing you as an advisor, or have any advice, I would be really grateful. Thank you again!\n\nAnushree"
       ],
-      "sent_steps": [],
+      "sent_steps": [
+        {
+          "date": "2026-12-04",
+          "to": "nght@comp.nus.edu.sg",
+          "sent_at_ist": "2026-12-03T23:25:39+05:30"
+        }
+      ],
       "status": "active",
       "interval_days": 2,
       "step_gaps": {
@@ -2720,12 +2862,12 @@
       "first_name": "Prof. Hooi",
       "to": "bhooi@comp.nus.edu.sg",
       "subject": "Student from Mumbai: NUS Summer Research Internship 2027 (trustworthy LLMs)",
-      "first_sent": null,
+      "first_sent": "2026-12-04",
       "tz": "Asia/Singapore",
       "generic_inbox": false,
       "suggested_person": "",
       "person_email": "",
-      "message_id": null,
+      "message_id": "<179632053998.10492.7469719144525987676@gmail.com>",
       "step_attach": {
         "0": "Anushree_Revankar_Resume.pdf"
       },
@@ -2734,7 +2876,13 @@
         "Dear Prof. Hooi,\n\nI'm following up on my note below in case it got buried. The internship deadline is 15 January, so even a short reply would help me a lot. Thank you!\n\nAnushree",
         "Dear Prof. Hooi,\n\nI know you're very busy, so this is my last note. If you are open to me listing you as an advisor, or have any advice, I would be really grateful. Thank you again!\n\nAnushree"
       ],
-      "sent_steps": [],
+      "sent_steps": [
+        {
+          "date": "2026-12-04",
+          "to": "bhooi@comp.nus.edu.sg",
+          "sent_at_ist": "2026-12-03T23:26:23+05:30"
+        }
+      ],
       "status": "active",
       "interval_days": 2,
       "step_gaps": {
@@ -2751,12 +2899,12 @@
       "first_name": "Prof. Hsu",
       "to": "whsu@comp.nus.edu.sg",
       "subject": "Student from Mumbai: NUS Summer Research Internship 2027 / research assistant (AI in health)",
-      "first_sent": null,
+      "first_sent": "2026-12-04",
       "tz": "Asia/Singapore",
       "generic_inbox": false,
       "suggested_person": "",
       "person_email": "",
-      "message_id": null,
+      "message_id": "<179632058343.10492.10380829452312256095@gmail.com>",
       "step_attach": {
         "0": "Anushree_Revankar_Resume.pdf"
       },
@@ -2765,7 +2913,13 @@
         "Dear Prof. Hsu,\n\nI'm following up on my note below in case it got buried. The internship deadline is 15 January, so even a short reply would help me a lot. Thank you!\n\nAnushree",
         "Dear Prof. Hsu,\n\nI know you're very busy, so this is my last note. If you are open to me listing you as an advisor, or have any advice, I would be really grateful. Thank you again!\n\nAnushree"
       ],
-      "sent_steps": [],
+      "sent_steps": [
+        {
+          "date": "2026-12-04",
+          "to": "whsu@comp.nus.edu.sg",
+          "sent_at_ist": "2026-12-03T23:27:33+05:30"
+        }
+      ],
       "status": "active",
       "interval_days": 2,
       "step_gaps": {
@@ -2782,12 +2936,12 @@
       "first_name": "Prof. Lee",
       "to": "leeml@comp.nus.edu.sg",
       "subject": "Student from Mumbai: NUS Summer Research Internship 2027 / research assistant (health data)",
-      "first_sent": null,
+      "first_sent": "2026-12-04",
       "tz": "Asia/Singapore",
       "generic_inbox": false,
       "suggested_person": "",
       "person_email": "",
-      "message_id": null,
+      "message_id": "<179632065390.10492.17655065816922748327@gmail.com>",
       "step_attach": {
         "0": "Anushree_Revankar_Resume.pdf"
       },
@@ -2796,7 +2950,13 @@
         "Dear Prof. Lee,\n\nI'm following up on my note below in case it got buried. The internship deadline is 15 January, so even a short reply would help me a lot. Thank you!\n\nAnushree",
         "Dear Prof. Lee,\n\nI know you're very busy, so this is my last note. If you are open to me listing you as an advisor, or have any advice, I would be really grateful. Thank you again!\n\nAnushree"
       ],
-      "sent_steps": [],
+      "sent_steps": [
+        {
+          "date": "2026-12-04",
+          "to": "leeml@comp.nus.edu.sg",
+          "sent_at_ist": "2026-12-03T23:28:49+05:30"
+        }
+      ],
       "status": "active",
       "interval_days": 2,
       "step_gaps": {
@@ -2813,12 +2973,12 @@
       "first_name": "Prof. Dickens",
       "to": "ephdbsl@nus.edu.sg",
       "subject": "Research Assistant (Quantitative) posting: student from Mumbai, data science",
-      "first_sent": null,
+      "first_sent": "2026-12-04",
       "tz": "Asia/Singapore",
       "generic_inbox": false,
       "suggested_person": "",
       "person_email": "",
-      "message_id": null,
+      "message_id": "<179632072955.10492.1580026954438978696@gmail.com>",
       "step_attach": {
         "0": "Anushree_Revankar_Resume.pdf"
       },
@@ -2827,7 +2987,13 @@
         "Dear Prof. Dickens,\n\nI'm following up on my note below in case it got buried. Even a short reply would mean a lot. Thank you!\n\nAnushree",
         "Dear Prof. Dickens,\n\nI know you're very busy, so this is my last note. If there is ever a project I could help with, I'd be really grateful to hear about it. Thank you again!\n\nAnushree"
       ],
-      "sent_steps": [],
+      "sent_steps": [
+        {
+          "date": "2026-12-04",
+          "to": "ephdbsl@nus.edu.sg",
+          "sent_at_ist": "2026-12-03T23:30:22+05:30"
+        }
+      ],
       "status": "active",
       "interval_days": 3,
       "step_gaps": {
@@ -2844,12 +3010,12 @@
       "first_name": "SGFIN team",
       "to": "sgfin@nus.edu.sg",
       "subject": "Research Analyst (ML/AI) role and research projects: student from Mumbai",
-      "first_sent": null,
+      "first_sent": "2026-12-04",
       "tz": "Asia/Singapore",
       "generic_inbox": true,
       "suggested_person": "",
       "person_email": "",
-      "message_id": null,
+      "message_id": "<179632082213.10492.13060113037708103870@gmail.com>",
       "step_attach": {
         "0": "Anushree_Revankar_Resume.pdf"
       },
@@ -2858,7 +3024,13 @@
         "Dear SGFIN team,\n\nI'm following up on my note below in case it got buried. Even a short reply would mean a lot. Thank you!\n\nAnushree",
         "Dear SGFIN team,\n\nI know you're very busy, so this is my last note. If there is ever a project I could help with, I'd be really grateful to hear about it. Thank you again!\n\nAnushree"
       ],
-      "sent_steps": [],
+      "sent_steps": [
+        {
+          "date": "2026-12-04",
+          "to": "sgfin@nus.edu.sg",
+          "sent_at_ist": "2026-12-03T23:31:27+05:30"
+        }
+      ],
       "status": "active",
       "interval_days": 3,
       "step_gaps": {
