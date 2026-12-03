@@ -250,3 +250,6 @@ timestamp,source,id,company,to,subject,status,error
 2026-12-03T05:50:40,auto follow-up 2,scheduled#students#dmeghana@ischool.berkeley.edu,Meghana Denduluri (student),dmeghana@ischool.berkeley.edu,Re: A student from Mumbai interested in MIMS,sent,
 2026-12-03T05:51:58,auto follow-up 2,scheduled#students#sanjaliroy@ischool.berkeley.edu,Sanjali Roy (student),sanjaliroy@ischool.berkeley.edu,Re: A student from Mumbai interested in MIMS,sent,
 2026-12-03T05:53:05,auto follow-up 2,scheduled#students#iuliiak@uci.edu,Julia Kim (student),iuliiak@uci.edu,Re: A student from Mumbai interested in the MS in Biotech Management,sent,
+2026-12-03T20:29:21,auto follow-up 1,scheduled#students#afsanebabak@gmail.com,Afsaneh Bababak (student),afsanebabak@gmail.com,Re: A student from Mumbai interested in ETH Zurich,sent,
+2026-12-03T20:30:28,auto follow-up 2,scheduled#jinlab#zjin.admin@cs.toronto.edu,Prof. Zhijing Jin (Jinesis AI Lab),zjin.admin@cs.toronto.edu,Re: Remote student researcher: LLM evaluation and multi-agent work (student from Mumbai),sent,
+2026-12-03T20:31:57,auto follow-up 1,scheduled#jinlab#changlingli.mpi@gmail.com,Changling Li (Jinesis AI Lab),changlingli.mpi@gmail.com,Re: A student from Mumbai interested in the Jinesis AI Lab,sent,
