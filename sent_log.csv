@@ -295,3 +295,4 @@ timestamp,source,id,company,to,subject,status,error
 2026-12-04T19:16:27,auto follow-up 2,scheduled#students#afsanebabak@gmail.com,Afsaneh Bababak (student),afsanebabak@gmail.com,Re: A student from Mumbai interested in ETH Zurich,sent,
 2026-12-04T19:17:18,auto follow-up 2,scheduled#jinlab#changlingli.mpi@gmail.com,Changling Li (Jinesis AI Lab),changlingli.mpi@gmail.com,Re: A student from Mumbai interested in the Jinesis AI Lab,sent,
 2026-12-04T19:18:48,auto follow-up 2,scheduled#students7u#vs3273@nyu.edu,Varad Suryavanshi (student),vs3273@nyu.edu,Re: A student from Mumbai interested in the MS in Computer Science at NYU,sent,
+2026-12-07T16:58:38,auto follow-up 1,scheduled#targetprofs#ponzetto@uni-mannheim.de,Prof. Simone Paolo Ponzetto (Mannheim),ponzetto@uni-mannheim.de,Re: Student from Mumbai: research projects in NLP and enterprise data,sent,

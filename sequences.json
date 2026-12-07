@@ -2824,7 +2824,7 @@
           "sent_at_ist": "2026-12-03T23:24:52+05:30"
         }
       ],
-      "status": "active",
+      "status": "replied",
       "interval_days": 2,
       "step_gaps": {
         "1": 2,
@@ -3009,7 +3009,7 @@
           "sent_at_ist": "2026-12-03T23:30:22+05:30"
         }
       ],
-      "status": "active",
+      "status": "replied",
       "interval_days": 3,
       "step_gaps": {
         "1": 3,
@@ -3046,7 +3046,7 @@
           "sent_at_ist": "2026-12-03T23:31:27+05:30"
         }
       ],
-      "status": "active",
+      "status": "replied",
       "interval_days": 3,
       "step_gaps": {
         "1": 3,
@@ -3266,6 +3266,11 @@
           "date": "2026-12-03",
           "to": "ponzetto@uni-mannheim.de",
           "sent_at_ist": "2026-12-03T23:38:05+05:30"
+        },
+        {
+          "date": "2026-12-07",
+          "to": "ponzetto@uni-mannheim.de",
+          "sent_at_ist": "2026-12-07T16:58:38+05:30"
         }
       ],
       "status": "active",
