@@ -297,3 +297,6 @@ timestamp,source,id,company,to,subject,status,error
 2026-12-04T19:18:48,auto follow-up 2,scheduled#students7u#vs3273@nyu.edu,Varad Suryavanshi (student),vs3273@nyu.edu,Re: A student from Mumbai interested in the MS in Computer Science at NYU,sent,
 2026-12-07T16:58:38,auto follow-up 1,scheduled#targetprofs#ponzetto@uni-mannheim.de,Prof. Simone Paolo Ponzetto (Mannheim),ponzetto@uni-mannheim.de,Re: Student from Mumbai: research projects in NLP and enterprise data,sent,
 2026-12-08T07:21:48,auto follow-up 1,scheduled#nusprofs#leeml@comp.nus.edu.sg,Prof. Mong Li Lee (NUS SoC),leeml@comp.nus.edu.sg,Re: Student from Mumbai: NUS Summer Research Internship 2027 / research assistant (health data),sent,
+2026-12-09T04:59:40,auto follow-up 1,scheduled#targetprofs#yanliu.cs@usc.edu,Prof. Yan Liu (USC Melady Lab),yanliu.cs@usc.edu,Re: Student from Mumbai: research projects in time series and health ML,sent,
+2026-12-09T05:01:07,auto follow-up 1,scheduled#targetprofs#jeyhan.lau@unimelb.edu.au,Assoc. Prof. Jey Han Lau (University of Melbourne),jeyhan.lau@unimelb.edu.au,Re: Student from Mumbai: research projects in legal NLP,sent,
+2026-12-09T05:02:01,auto follow-up 1,scheduled#targetprofs#carenini@cs.ubc.ca,Prof. Giuseppe Carenini (UBC),carenini@cs.ubc.ca,Re: Student from Mumbai: research projects in NLP,sent,
