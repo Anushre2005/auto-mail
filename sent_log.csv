@@ -302,3 +302,4 @@ timestamp,source,id,company,to,subject,status,error
 2026-12-09T05:02:01,auto follow-up 1,scheduled#targetprofs#carenini@cs.ubc.ca,Prof. Giuseppe Carenini (UBC),carenini@cs.ubc.ca,Re: Student from Mumbai: research projects in NLP,sent,
 2026-12-10T08:24:13,auto follow-up 1,scheduled#nusprofs#nght@comp.nus.edu.sg,Prof. Hwee Tou Ng (NUS SoC),nght@comp.nus.edu.sg,Re: Student from Mumbai: NUS Summer Research Internship 2027 / research assistant (NLP),sent,
 2026-12-10T08:25:31,auto follow-up 1,scheduled#nusprofs#whsu@comp.nus.edu.sg,Prof. Wynne Hsu (NUS SoC),whsu@comp.nus.edu.sg,Re: Student from Mumbai: NUS Summer Research Internship 2027 / research assistant (AI in health),sent,
+2026-12-10T22:15:43,auto follow-up 1,scheduled#targetprofs#georgechen@cmu.edu,Assoc. Prof. George H. Chen (CMU Heinz),georgechen@cmu.edu,Re: Student from Mumbai: research projects in ML for health,sent,
