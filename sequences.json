@@ -2864,9 +2864,14 @@
           "date": "2026-12-10",
           "to": "nght@comp.nus.edu.sg",
           "sent_at_ist": "2026-12-10T08:24:13+05:30"
+        },
+        {
+          "date": "2026-12-11",
+          "to": "nght@comp.nus.edu.sg",
+          "sent_at_ist": "2026-12-11T11:17:10+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 2,
       "step_gaps": {
         "1": 2,
@@ -2901,6 +2906,11 @@
           "date": "2026-12-04",
           "to": "bhooi@comp.nus.edu.sg",
           "sent_at_ist": "2026-12-03T23:26:23+05:30"
+        },
+        {
+          "date": "2026-12-11",
+          "to": "bhooi@comp.nus.edu.sg",
+          "sent_at_ist": "2026-12-11T11:17:59+05:30"
         }
       ],
       "status": "active",
@@ -2943,9 +2953,14 @@
           "date": "2026-12-10",
           "to": "whsu@comp.nus.edu.sg",
           "sent_at_ist": "2026-12-10T08:25:31+05:30"
+        },
+        {
+          "date": "2026-12-11",
+          "to": "whsu@comp.nus.edu.sg",
+          "sent_at_ist": "2026-12-11T11:19:27+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 2,
       "step_gaps": {
         "1": 2,
@@ -2985,9 +3000,14 @@
           "date": "2026-12-08",
           "to": "leeml@comp.nus.edu.sg",
           "sent_at_ist": "2026-12-08T07:21:48+05:30"
+        },
+        {
+          "date": "2026-12-11",
+          "to": "leeml@comp.nus.edu.sg",
+          "sent_at_ist": "2026-12-11T11:20:50+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 2,
       "step_gaps": {
         "1": 2,
