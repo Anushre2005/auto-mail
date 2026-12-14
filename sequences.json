@@ -3126,9 +3126,14 @@
           "date": "2026-12-10",
           "to": "georgechen@cmu.edu",
           "sent_at_ist": "2026-12-10T22:15:43+05:30"
+        },
+        {
+          "date": "2026-12-14",
+          "to": "georgechen@cmu.edu",
+          "sent_at_ist": "2026-12-14T22:45:03+05:30"
         }
       ],
-      "status": "active",
+      "status": "finished",
       "interval_days": 3,
       "step_gaps": {
         "1": 3,
