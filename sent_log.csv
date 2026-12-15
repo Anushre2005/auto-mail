@@ -310,3 +310,4 @@ timestamp,source,id,company,to,subject,status,error
 2026-12-11T23:31:10,auto follow-up 2,scheduled#students7u#vinitachimalgi@gmail.com,Vinita Chimalgi (student),vinitachimalgi@gmail.com,Re: A student from Mumbai interested in MS&E at Stanford,sent,
 2026-12-11T23:32:46,auto follow-up 2,scheduled#targetprofs#carenini@cs.ubc.ca,Prof. Giuseppe Carenini (UBC),carenini@cs.ubc.ca,Re: Student from Mumbai: research projects in NLP,sent,
 2026-12-14T22:45:03,auto follow-up 2,scheduled#targetprofs#georgechen@cmu.edu,Assoc. Prof. George H. Chen (CMU Heinz),georgechen@cmu.edu,Re: Student from Mumbai: research projects in ML for health,sent,
+2026-12-16T03:03:41,auto follow-up 2,scheduled#targetprofs#yanliu.cs@usc.edu,Prof. Yan Liu (USC Melady Lab),yanliu.cs@usc.edu,Re: Student from Mumbai: research projects in time series and health ML,sent,
